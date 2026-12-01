@@ -81,7 +81,7 @@ There was no external customer segment. A community film featured four community
 - **Rob.** An agent-driven migration of 150 Memcached instances to Valkey that people had expected to take years.
 - **Vivek Raja P S.** Contributed robot control to an open source agent SDK and turned a DeepRacer into a robot you can talk to.
 
-Werner Vogels presented the **Now Go Build Award** to AWS Data Hero Rob Koch for work on sign language recognition that serves deaf and neurodivergent communities. ([75:09](https://youtu.be/4AiKCcx825g?t=4509))
+Werner Vogels presented the **Now Go Build Award** to AWS Data Hero Rob Koch for work on sign language recognition that serves deaf and neurodivergent communities. ([73:59](https://youtu.be/4AiKCcx825g?t=4439))
 
 ### What was missing
 

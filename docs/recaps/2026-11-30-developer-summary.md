@@ -53,7 +53,7 @@ alt_label: "Read the full recap"
 ### Community and the Now Go Build Award
 
 - **Community stories.** A film featured Christian Bonzelet's agent-first team at Bundesliga, Rosanna's bootcamps across Latin America, Rob's agent-driven migration of 150 Memcached instances to Valkey, and Vivek Raja P S's talking DeepRacer robot. ([70:36](https://youtu.be/4AiKCcx825g?t=4236))
-- **Now Go Build Award.** Werner Vogels presented it to AWS Data Hero Rob Koch for sign language recognition work. ([75:09](https://youtu.be/4AiKCcx825g?t=4509))
+- **Now Go Build Award.** Werner Vogels presented it to AWS Data Hero Rob Koch for sign language recognition work. ([73:59](https://youtu.be/4AiKCcx825g?t=4439))
 
 ### What was missing
 
