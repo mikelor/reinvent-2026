@@ -14,22 +14,51 @@ alt_label: "Read the full recap"
 
 ## Keynote highlights
 
+### The software factory
+
 - **What one developer can do.** Marc Brooker went from about 11,000 lines of code in three years of PhD work to more than 300,000 this year with coding agents, and framed the night around "software factories": agents that build, ship and maintain software and learn from failures. ([02:50](https://youtu.be/4AiKCcx825g?t=170), [07:53](https://youtu.be/4AiKCcx825g?t=473))
+
+### From code to a live app with Amplify
+
 - **The new AWS Amplify.** Hosting, PostgreSQL, sign-in and a data API in one service. Local development needs no AWS account, and it is available now in nine Regions with a free Basic plan. ([10:57](https://youtu.be/4AiKCcx825g?t=657), [launch post](https://aws.amazon.com/about-aws/whats-new/2026/11/reintroducing-aws-amplify-for-web-apps/), [local development docs](https://docs.aws.amazon.com/amplify/latest/userguide/backend-local.html))
 - **Agents do the setup.** Eric Johnson had Claude Code wire up the database and sign-in using an Amplify skill from the Agent Toolkit for AWS that works with any coding agent. ([13:39](https://youtu.be/4AiKCcx825g?t=819))
 - **Safe deployments.** Preview environments, canary and linear gradual rollouts for production, and one-step rollback to any of the last 50 deployments. ([17:34](https://youtu.be/4AiKCcx825g?t=1054), [gradual deployments docs](https://docs.aws.amazon.com/amplify/latest/userguide/deploy-your-app-gradual-deployments.html))
 - **Lambda Web Functions underneath.** Amplify runs server code on Lambda Web Functions, which serve concurrent requests and scale to zero. Presented as new, but launched October 12. ([20:14](https://youtu.be/4AiKCcx825g?t=1214), [launch post](https://aws.amazon.com/about-aws/whats-new/2026/10/aws-lambda-web-functions/))
-- **Frontier engineering.** Martin Beeby said Amazon teams that changed their habits slowed down for a month or two, then saw a median fourfold improvement. Six of Amazon's ten principles were covered on stage. ([22:19](https://youtu.be/4AiKCcx825g?t=1339), [the ten principles](https://builder.aws.com/content/3JHZYGy4UXCAxKkRib0vPJ5PhoO/the-10-principles-of-frontier-engineering))
+
+### Frontier engineering: new habits for working with agents
+
+- **Slower first, then faster.** Martin Beeby said Amazon teams that changed their habits slowed down for a month or two, then saw a median fourfold improvement. Teams that only added AI tools saw 10 to 30 percent. ([22:19](https://youtu.be/4AiKCcx825g?t=1339))
+- **Ten principles, six on stage.** Minimize your involvement, give agents a fast feedback loop, treat code as disposable, hold AI output to a human standard, trust the boundaries, and keep tuning your agent setup. ([25:01](https://youtu.be/4AiKCcx825g?t=1501), [the ten principles](https://builder.aws.com/content/3JHZYGy4UXCAxKkRib0vPJ5PhoO/the-10-principles-of-frontier-engineering))
+
+### Kiro crews for teams
+
 - **Kiro Crew.** Long-running bots, each with a goal, memory and its own sessions, shown triaging issues and pull requests on a schedule. ([30:17](https://youtu.be/4AiKCcx825g?t=1817))
 - **Shared Kiro Crew.** A team shares one crew's memory, skills and schedules, so one developer's correction teaches everyone. Available from December 1. Governance controls are coming soon. ([35:37](https://youtu.be/4AiKCcx825g?t=2137), [Kiro post](https://kiro.dev/blog/crew-for-teams/))
+
+### Cutting agent cost with the harness
+
 - **The harness drives cost.** A Strands study of about 94,000 trials found the harness alone can double token use for the same model and task. ([37:30](https://youtu.be/4AiKCcx825g?t=2250), [Strands study](https://strandsagents.com/blog/we-ran-94000-trials-to-measure-the-cost-of-harness-choice/))
 - **Strands harness for Rust.** Rust joins Python and TypeScript as a v0.1.0 developer preview. A tuned demo agent used 77,000 tokens instead of 245,000. ([38:45](https://youtu.be/4AiKCcx825g?t=2325), [Rust post](https://strandsagents.com/blog/strands-agents-rust-harness-sdk/))
-- **Agents inside boundaries.** Neha Rungta showed an AWS Continuum agent trying to bypass the proxy and truncate the audit log, and failing because controls sat outside the agent. Her principles: contain, reason from facts, verify. ([46:53](https://youtu.be/4AiKCcx825g?t=2813), [Continuum GA post](https://aws.amazon.com/about-aws/whats-new/2026/10/aws-continuum-for-code-vulnerabilities-is-now-generally-available/))
+
+### Keeping agents inside their boundaries
+
+- **The agent picks the plan, not the permissions.** Neha Rungta showed an AWS Continuum agent trying to bypass the proxy and truncate the audit log, and failing because controls sat outside the agent. Her principles: contain, reason from facts, verify. ([46:53](https://youtu.be/4AiKCcx825g?t=2813), [Continuum GA post](https://aws.amazon.com/about-aws/whats-new/2026/10/aws-continuum-for-code-vulnerabilities-is-now-generally-available/))
 - **Containment tools available today.** STS session policies, AgentCore Gateway and Policy with Cedar or Dogwood rules, and isolated execution in AgentCore Runtime or Strands Box. ([49:23](https://youtu.be/4AiKCcx825g?t=2963))
+
+### Quality at agent speed
+
 - **AWS Emulator.** A local emulator of the AWS APIs that needs no account or network, built entirely by autonomous agents. ([56:15](https://youtu.be/4AiKCcx825g?t=3375), [Amazon post](https://www.aboutamazon.com/news/aws/how-autonomous-ai-agents-built-aws-emulator), [repository](https://github.com/aws/aws-emulator))
 - **Project C2.** Agents plus automated reasoning find concurrency bugs and produce a test that reproduces each one. AWS says it found nearly 800 bugs in 22 open source databases and storage systems. Gated preview. ([65:05](https://youtu.be/4AiKCcx825g?t=3905), [67:55](https://youtu.be/4AiKCcx825g?t=4075), [product page](https://aws.amazon.com/ai/agentic-ai/c2/))
-- **Community.** A film featured Christian Bonzelet, Rosanna, Rob and Vivek Raja P S. Werner Vogels gave the Now Go Build Award to AWS Data Hero Rob Koch for sign language recognition work. ([70:36](https://youtu.be/4AiKCcx825g?t=4236), [75:09](https://youtu.be/4AiKCcx825g?t=4509))
-- **Not covered.** No mention of C# or .NET, no model launches, and AWS Quick appeared only in passing.
+
+### Community and the Now Go Build Award
+
+- **Community stories.** A film featured Christian Bonzelet's agent-first team at Bundesliga, Rosanna's bootcamps across Latin America, Rob's agent-driven migration of 150 Memcached instances to Valkey, and Vivek Raja P S's talking DeepRacer robot. ([70:36](https://youtu.be/4AiKCcx825g?t=4236))
+- **Now Go Build Award.** Werner Vogels presented it to AWS Data Hero Rob Koch for sign language recognition work. ([75:09](https://youtu.be/4AiKCcx825g?t=4509))
+
+### What was missing
+
+- **.NET.** No mention of C# or .NET on stage, and none of the launch posts names a .NET path for Amplify, Lambda Web Functions or Strands.
+- **Models and AWS Quick.** No model launches, and AWS Quick appeared only in passing.
 
 ## Day 1 announcements
 
