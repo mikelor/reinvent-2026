@@ -12,12 +12,6 @@ alt_url: /recaps/2026-12-01-ceo/
 alt_label: "Read the full recap"
 ---
 
-## What matters for us
-
-- **Agent governance.** Test whether Greenlight can enforce an approved business rule outside the agent and whether the audit trail identifies the action that actually happened.
-- **AI spend.** Bedrock Gateway can cap inference spend; AgentCore can estimate run costs. Test what reconciles to billed usage and measure cost per successful workflow.
-- **Quick vs. Microsoft 365 Copilot.** When the previews open, run the same document or spreadsheet task in both products. Compare what the agent can edit, what a reviewer can approve, and what the workflow costs.
-
 ## Keynote highlights
 
 ### Agents as the new super users

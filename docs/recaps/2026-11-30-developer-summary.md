@@ -12,12 +12,6 @@ alt_url: /recaps/2026-11-30-developer/
 alt_label: "Read the full recap"
 ---
 
-## What matters for us
-
-- **Modernization.** The new Amplify makes agent-written web apps easier to ship and roll back. Treat the demo as a reference for deployment controls; it did not establish a path for existing .NET workloads.
-- **Team agents.** Shared Kiro Crew gives a team common memory and skills. For a pilot, connect only resources everyone may access and verify who approved an action versus which identity actually executed it.
-- **Cost and quality.** Compare agent setups on the same task and acceptance checks. Count retries and human review before drawing conclusions from token savings alone.
-
 ## Keynote highlights
 
 ### The software factory
