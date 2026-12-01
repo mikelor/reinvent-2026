@@ -1,0 +1,20 @@
+---
+layout: default
+---
+<article class="wrap">
+  <header class="page-head">
+    <p class="meta"><a href="{{ '/recaps/' | relative_url }}">Daily recaps</a> / Day {{ page.day }}</p>
+    <h1>{{ page.title }}</h1>
+    {% if page.summary %}<p class="lede">{{ page.summary }}</p>{% endif %}
+    <dl class="facts">
+      <div><dt>When</dt><dd>{{ page.when }}</dd></div>
+      <div><dt>Where</dt><dd>{{ page.venue }}</dd></div>
+      <div><dt>On stage</dt><dd>{{ page.speakers }}</dd></div>
+      {% if page.replay %}<div><dt>Replay</dt><dd><a href="{{ page.replay }}">Watch the recording</a></dd></div>{% endif %}
+    </dl>
+    {% if page.status_note %}<p class="status-note"><strong>{{ page.status | default: "Draft" }}.</strong> {{ page.status_note }}</p>{% endif %}
+  </header>
+  <div class="prose">
+    {{ content }}
+  </div>
+</article>

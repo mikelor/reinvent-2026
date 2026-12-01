@@ -1,0 +1,29 @@
+title: "re:Invent 2026 field report"
+description: "Daily keynote recaps, session notes and an AWS and Microsoft agent stack comparison from AWS re:Invent 2026 in Las Vegas."
+url: "https://mikelor.github.io"
+baseurl: "/reinvent-2026"
+replay_channel: "https://www.youtube.com/@AWSEventsChannel"
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+
+collections:
+  recaps:
+    output: true
+
+defaults:
+  - scope:
+      path: ""
+      type: recaps
+    values:
+      layout: recap
+  - scope:
+      path: ""
+      type: pages
+    values:
+      layout: page
+
+exclude:
+  - README.md

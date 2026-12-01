@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title %}{{ page.title }} | {% endif %}{{ site.title }}</title>
+  <meta name="description" content="{{ page.summary | default: site.description | strip_html | escape }}">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Hanken+Grotesk:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <a class="brand" href="{{ '/' | relative_url }}">re:Invent 2026 <span>field report</span></a>
+      <nav aria-label="Main">
+        <a href="{{ '/recaps/' | relative_url }}"{% if page.url contains '/recaps/' %} aria-current="page"{% endif %}>Daily recaps</a>
+        <a href="{{ '/sessions/' | relative_url }}"{% if page.url contains '/sessions/' %} aria-current="page"{% endif %}>Sessions</a>
+        <a href="{{ '/stack/' | relative_url }}"{% if page.url contains '/stack/' %} aria-current="page"{% endif %}>Stack</a>
+        <a href="{{ '/dossiers/' | relative_url }}"{% if page.url contains '/dossiers/' %} aria-current="page"{% endif %}>Dossiers</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    {{ content }}
+  </main>
+
+  <footer class="colophon">
+    <div class="wrap">
+      <p>Independent notes from an attendee. Not affiliated with or endorsed by Amazon Web Services or Microsoft. Product names belong to their owners.</p>
+      <p>Release status changes quickly during the conference. Check the linked primary sources before relying on availability, pricing or Region details.</p>
+    </div>
+  </footer>
+</body>
+</html>

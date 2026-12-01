@@ -1,0 +1,5 @@
+# This repository is public. Only the site in docs/ is tracked.
+# Working notes, transcripts, drafts and last year's files stay local.
+/*
+!/.gitignore
+!/docs/

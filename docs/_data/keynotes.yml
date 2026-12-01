@@ -1,0 +1,27 @@
+# The five keynotes, in order. Add `recap:` (the recap's permalink) once a recap is published.
+- day: Mon
+  date: Nov 30
+  name: Developer
+  time: "7:30 p.m."
+  speakers: Marc Brooker, Eric Johnson, Martin Beeby, Neha Rungta
+  recap: /recaps/2026-11-30-developer/
+- day: Tue
+  date: Dec 1
+  name: CEO
+  time: "8:30 a.m."
+  speakers: Matt Garman
+- day: Wed
+  date: Dec 2
+  name: Data and AI
+  time: "8:30 a.m."
+  speakers: Swami Sivasubramanian
+- day: Wed
+  date: Dec 2
+  name: Partner
+  time: "3:00 p.m."
+  speakers: Ruba Borno
+- day: Thu
+  date: Dec 3
+  name: Technical Innovations
+  time: "8:30 a.m."
+  speakers: Matt Wood

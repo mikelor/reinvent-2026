@@ -1,0 +1,29 @@
+---
+layout: default
+title: Daily recaps
+permalink: /recaps/
+---
+{% assign recaps = site.recaps | sort: "date" | reverse %}
+<div class="wrap">
+  <header class="page-head">
+    <h1>Daily recaps</h1>
+    <p class="lede">One recap per keynote: highlights by topic, guests and customers, then a table of the day's announcements with a competitive read.</p>
+  </header>
+
+  <ul class="recap-list">
+    {% for r in recaps %}
+    <li>
+      <p class="meta">Day {{ r.day }}, {{ r.when }}</p>
+      <h2><a href="{{ r.url | relative_url }}">{{ r.title }}</a></h2>
+      <p>{{ r.summary }}</p>
+    </li>
+    {% endfor %}
+    {% for k in site.data.keynotes %}{% unless k.recap %}
+    <li class="pending">
+      <p class="meta">{{ k.day }}, {{ k.date }}, {{ k.time }} PT</p>
+      <h2>{{ k.name }} Keynote</h2>
+      <p class="meta">Recap to come. {{ k.speakers }}.</p>
+    </li>
+    {% endunless %}{% endfor %}
+  </ul>
+</div>

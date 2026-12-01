@@ -1,0 +1,59 @@
+---
+layout: default
+---
+{% assign recaps = site.recaps | sort: "date" | reverse %}
+{% assign latest = recaps | first %}
+
+<section class="wrap home-head">
+  <h1>AWS re:Invent 2026, one keynote at a time</h1>
+  <p class="lede">Notes from Las Vegas, November 30 to December 4. Each recap covers what was announced, what the demos actually showed, and how it compares with Microsoft for teams building agents and .NET software.</p>
+
+  <ol class="week" aria-label="Keynote schedule">
+    {% for k in site.data.keynotes %}
+    <li class="stop{% if k.recap %} is-filed{% endif %}">
+      <p class="stop-when">{{ k.day }}, {{ k.date }}, {{ k.time }} PT</p>
+      <p class="stop-name">{% if k.recap %}<a href="{{ k.recap | relative_url }}">{{ k.name }}</a>{% else %}{{ k.name }}{% endif %}</p>
+      <p class="stop-who">{{ k.speakers }}</p>
+      <p class="stop-state">{% if k.recap %}Recap published{% else %}Recap to come{% endif %}</p>
+    </li>
+    {% endfor %}
+  </ol>
+</section>
+
+<div class="wrap home-grid">
+  <section aria-labelledby="latest-h">
+    <h2 id="latest-h">Latest recap</h2>
+    {% if latest %}
+    <div class="latest">
+      <p class="meta">Day {{ latest.day }}, {{ latest.when }}</p>
+      <h3><a href="{{ latest.url | relative_url }}">{{ latest.title }}</a></h3>
+      <p>{{ latest.summary }}</p>
+      {% if latest.headlines %}
+      <ul>
+        {% for h in latest.headlines %}<li>{{ h }}</li>{% endfor %}
+      </ul>
+      {% endif %}
+    </div>
+    {% else %}
+    <p>The first recap goes up after the Developer Keynote replay is available.</p>
+    {% endif %}
+  </section>
+
+  <section aria-labelledby="more-h">
+    <h2 id="more-h">Also in this report</h2>
+    <ul class="linklist">
+      <li>
+        <a href="{{ '/stack/' | relative_url }}">The enterprise agent stack</a>
+        <p>AWS and Microsoft compared layer by layer, with a log of what the conference changes.</p>
+      </li>
+      <li>
+        <a href="{{ '/dossiers/' | relative_url }}">Product dossiers</a>
+        <p>Where Quick, AgentCore, Kiro, Bedrock and their Microsoft counterparts stood before the event, and what to test.</p>
+      </li>
+      <li>
+        <a href="{{ '/sessions/' | relative_url }}">Session recaps</a>
+        <p>Breakouts, chalk talks and labs, grouped by product.</p>
+      </li>
+    </ul>
+  </section>
+</div>
