@@ -13,6 +13,8 @@ headlines:
   - "Kiro Crew can now be shared, so a team works with one set of long-running bots, memory and skills."
   - "Project C2, a neurosymbolic bug finder, entered gated preview. AWS says it found about 800 reproducible bugs in 22 open source databases and storage systems."
   - "No one on stage mentioned C#, .NET or Visual Studio."
+alt_url: /recaps/2026-11-30-developer-summary/
+alt_label: "Read the short summary"
 status: "Checked December 1"
 status_note: "Names, dates, Regions and release status were checked against AWS, Kiro and Strands launch posts on December 1. Where a launch post does not confirm something shown on stage, the text says so. Comparisons with Microsoft and GitHub products are the author's reading, not vendor claims."
 ---

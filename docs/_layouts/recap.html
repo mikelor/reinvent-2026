@@ -12,6 +12,7 @@ layout: default
       <div><dt>On stage</dt><dd>{{ page.speakers }}</dd></div>
       {% if page.replay %}<div><dt>Replay</dt><dd><a href="{{ page.replay }}">Watch the recording</a></dd></div>{% endif %}
     </dl>
+    {% if page.alt_url %}<p class="alt-link"><a href="{{ page.alt_url | relative_url }}">{{ page.alt_label }}</a></p>{% endif %}
     {% if page.status_note %}<p class="status-note"><strong>{{ page.status | default: "Draft" }}.</strong> {{ page.status_note }}</p>{% endif %}
   </header>
   <div class="prose">
