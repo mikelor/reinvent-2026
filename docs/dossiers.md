@@ -19,7 +19,7 @@ Baseline as of November 24, 2026. For each change, the aim is to record release 
 
 **Open questions.** For a C# agent, what are the supported framework, packaging and regional requirements? Where does state live, how do tools get credentials, what telemetry is available, how is policy evaluated, and what does migration from an existing runtime take? How does this compare with Foundry Agent Service?
 
-**Nov 30, Developer Keynote.** AgentCore Gateway, Policy (with rules in Cedar) and Runtime session isolation were presented as the containment layer for agents. Nothing new was announced for AgentCore itself. [Recap]({{ '/recaps/2026-11-30-developer/' | relative_url }})
+**Nov 30, Developer Keynote.** AgentCore Gateway, Policy (with rules in Cedar or Dogwood) and Runtime session isolation were presented as the containment layer for agents. Nothing new was announced for AgentCore itself. [Recap]({{ '/recaps/2026-11-30-developer/' | relative_url }})
 
 ## Kiro and .NET development
 
@@ -27,7 +27,7 @@ Baseline as of November 24, 2026. For each change, the aim is to record release 
 
 **Open questions.** Is there an ASP.NET Core or legacy .NET example with spec, change review, test execution, CI handoff and deployment? What is supported in Visual Studio versus VS Code? How do daily workflow, controls, model choice and licensing compare with GitHub Copilot, Claude Code and Codex?
 
-**Nov 30, Developer Keynote.** Shared Kiro Crew announced: a team shares one crew of long-running bots with common memory, skills and schedules. Status to verify. No .NET content in the keynote. [Recap]({{ '/recaps/2026-11-30-developer/' | relative_url }})
+**Nov 30, Developer Keynote.** Shared Kiro Crew announced: a team shares one crew of long-running bots with common memory, skills and schedules. Kiro's post says it can be set up from December 1. Each shared crew takes its own Kiro seat and needs IAM Identity Center, everyone in a crew has the same access in this release, and governance controls are listed as coming soon. No .NET content in the keynote. [Recap]({{ '/recaps/2026-11-30-developer/' | relative_url }})
 
 ## Models and inference
 

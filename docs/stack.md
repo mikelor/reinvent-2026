@@ -33,11 +33,11 @@ Glean belongs beside the work-surface and context rows for cross-application sea
 
 ## What the conference changed
 
-Entries here are as stated on stage and move to "verified" once the launch post and documentation have been checked.
+Release status is from the vendor launch posts linked in each recap, checked December 1.
 
 | Date | Layer | Change and release status | Source | Decision affected |
 | --- | --- | --- | --- | --- |
-| Nov 30 | 2. Build and author | Shared Kiro Crew: one set of long-running bots, memory and skills for a team. Status to verify. | [Developer Keynote recap]({{ '/recaps/2026-11-30-developer/' | relative_url }}) | Whether agent setup is a team asset that can be reviewed and governed, compared with GitHub Copilot's shared agents and instructions. |
-| Nov 30 | 2. Build and author | Strands harness with tested defaults, in Python, TypeScript and Rust. No C# mentioned. Status to verify. | [Developer Keynote recap]({{ '/recaps/2026-11-30-developer/' | relative_url }}) | Which language a custom agent team builds in, and how much context management they write themselves. |
-| Nov 30 | 2. Build and author | The new AWS Amplify, with local development, previews, canary deployments and rollback. Status to verify. | [Developer Keynote recap]({{ '/recaps/2026-11-30-developer/' | relative_url }}) | Where agent-written web apps are deployed and what controls sit between an agent and production. |
-| Nov 30 | Across layers | Neurosymbolic bug finding project in gated preview. Name to verify. | [Developer Keynote recap]({{ '/recaps/2026-11-30-developer/' | relative_url }}) | How much review a team needs before trusting agent-written concurrent or distributed code. |
+| Nov 30 | 2. Build and author | Shared Kiro Crew: one set of long-running bots, memory and skills for a team. Available to set up from December 1, with governance controls listed as coming soon. | [Developer Keynote recap]({{ '/recaps/2026-11-30-developer/' | relative_url }}) | Whether agent setup is a team asset that can be reviewed and governed, compared with GitHub Copilot's shared agents and instructions. |
+| Nov 30 | 2. Build and author | Strands harness and SDK for Rust, a v0.1.0 developer preview. The harness has been available for Python and TypeScript since September 21. No C# version. | [Developer Keynote recap]({{ '/recaps/2026-11-30-developer/' | relative_url }}) | Which language a custom agent team builds in, and how much context management they write themselves. |
+| Nov 30 | 2. Build and author | The new AWS Amplify: hosting, PostgreSQL, sign-in, preview environments and rollback. Available in nine Regions with a free Basic plan. No .NET framework named. | [Developer Keynote recap]({{ '/recaps/2026-11-30-developer/' | relative_url }}) | Where agent-written web apps are deployed and what controls sit between an agent and production. |
+| Nov 30 | Across layers | Project C2 (Project Code Confidence), neurosymbolic bug finding for concurrency bugs. Gated preview by invitation. | [Developer Keynote recap]({{ '/recaps/2026-11-30-developer/' | relative_url }}) | How much review a team needs before trusting agent-written concurrent or distributed code. |
