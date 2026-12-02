@@ -2,7 +2,7 @@
 title: Product dossiers
 permalink: /dossiers/
 summary: "Where each product stood going into the conference and the questions this report is trying to answer about it. Conference changes are added as they are verified."
-updated: "December 1, 2026"
+updated: "December 2, 2026"
 ---
 
 Baseline as of November 24, 2026. For each change, the aim is to record release status, Regions, prerequisites, pricing basis, who benefits, and what still needs a test.
@@ -13,6 +13,12 @@ Baseline as of November 24, 2026. For each change, the aim is to record release 
 
 **Open questions.** How does in-app task completion compare with Microsoft 365 Copilot, and agent authoring with Copilot Studio? What do live permissions, action approvals, audit, sharing, deployment and entitlements look like? How much of the value comes from cross-application context versus Office-native editing?
 
+**Dec 1, CEO Keynote.** Quick Docs, Quick Sheets and Quick Slides were announced as AI-native documents, spreadsheets and presentations where agents edit alongside people with tracked changes and live data links. Garman presented them as native in Quick today, but Quick Docs preview starts in December and Sheets and Slides previews in January 2027. Quick can now use the context graph from AWS Context, in N. Virginia, Oregon and Ireland. A Kiro integration with a shared Kiro and Quick credit pool, proactive follow-ups and an industry catalog are in preview. Every attendee was offered six months of Quick free. Allianz said about 100,000 employees use AllianzGPT on Quick. [Recap]({{ '/recaps/2026-12-01-ceo/' | relative_url }}), [Quick post](https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work), [Quick Docs preview](https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-docs-preview/), [Context in Quick](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-context-in-aws-quick/), [Kiro integration](https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-kiro-integration-shared-license/)
+
+**Hands-on, Dec 1.** In the Windows desktop app, Microsoft 365 is not one connector: Outlook, OneDrive, SharePoint, Teams and OneNote each connect separately with their own Microsoft sign-in, and a tenant admin may need to approve them. The Quick sign-in and the Microsoft sign-ins are independent. Local files are read only from folders you add, and only while the desktop app runs. The app is branded Amazon Quick, while launch posts say AWS Quick.
+
+**Next test.** When the previews open, run the same document and spreadsheet task in Quick and in Microsoft 365 Copilot, and compare what the agent can edit, what a reviewer approves, and the cost.
+
 ## Amazon Bedrock AgentCore
 
 **Baseline.** AgentCore supports deployment and operation of custom agents. AWS published a C# hosting path with `AWS.AgentCore.Hosting` in August. Runtime V2 became the default for new runtimes where supported in November, and the managed harness added Strands defaults and lifecycle hooks. OpenAI-powered Bedrock Managed Agents is a distinct preview path as of this baseline. [C# deployment](https://aws.amazon.com/blogs/developer/building-and-deploying-net-ai-agents-with-amazon-bedrock-agentcore/), [Runtime V2](https://aws.amazon.com/about-aws/whats-new/2026/11/new-agentcore-runtime-default/), [harness update](https://aws.amazon.com/blogs/machine-learning/amazon-bedrock-agentcore-harness-adds-strands-harness-defaults-built-in-tools-and-lifecycle-hooks/), [Managed Agents preview](https://aws.amazon.com/about-aws/whats-new/2026/09/bedrock-managed-agents-preview/)
@@ -21,6 +27,20 @@ Baseline as of November 24, 2026. For each change, the aim is to record release 
 
 **Nov 30, Developer Keynote.** AgentCore Gateway, Policy (with rules in Cedar or Dogwood) and Runtime session isolation were presented as the containment layer for agents. Nothing new was announced for AgentCore itself. [Recap]({{ '/recaps/2026-11-30-developer/' | relative_url }})
 
+**Dec 1, CEO Keynote.** AgentCore has tens of thousands of customers, who deployed twice as many agents in the last three months as in the previous nine. Garman's trust in depth framework added controls around it:
+
+- **IAM for agents** (preview): a verifiable SPIFFE identity for each agent on top of its IAM role, with short-lived credentials and CloudTrail attribution. Works with AgentCore Runtime, AgentCore Gateway and EKS. [Launch post](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iam-agent-workload-identity/)
+- **AWS Greenlight** (preview, seven Regions): automated reasoning checks agent rules for gaps and conflicts, and approved rules are enforced in AgentCore Gateway or Strands Box, outside the agent. [Launch post](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-greenlight-preview)
+- **Strands Box on AgentCore Runtime**: each session in its own microVM, with every file, command, HTTP request and MCP call checked against a Dogwood policy. [Launch post](https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-runtime-strands-box/)
+- **Third-party guardrails in AgentCore Policy** (generally available): Check Point, Netskope, Rubrik, SentinelOne and Zscaler, with CrowdStrike coming. [Launch post](https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-policy-3-p-guardrails/)
+- **Cost visibility** (preview) by agent, session and fleet, and built-in evaluators priced 10 times lower. [Launch post](https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-agent-fleet-cost-visibility/)
+- **Agent Registry fleet view** (generally available): one view of agents across an organization, with one-click quarantine for AgentCore Runtime agents. [Launch post](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-agent-registry-fleet-view-governance/)
+- **AWS Assurance** (generally available) maps AgentCore agent configuration into audit evidence. [Launch post](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-assurance-ga/)
+
+Claude Managed Agents for Amazon Bedrock also entered preview the same day, as another managed path alongside Bedrock Managed Agents powered by OpenAI. [Recap]({{ '/recaps/2026-12-01-ceo/' | relative_url }}), [Claude Managed Agents](https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/)
+
+**Still open.** None of these posts mentions the C# hosting path. Test whether a C# agent on AgentCore Runtime can use IAM for agents and a Greenlight rule set, and how Greenlight compares with Entra Agent ID plus Agent 365 controls.
+
 ## Kiro and .NET development
 
 **Baseline.** Kiro documents specs, steering and hooks, with IDE, VS Code extension, CLI and web surfaces. AWS teaches .NET modernization with AWS Transform and Kiro in session MAM416, which gives a legacy modernization example alongside the separate C# agent-hosting path. [Kiro docs](https://kiro.dev/docs/), [AWS .NET session guide](https://aws.amazon.com/blogs/modernizing-with-aws/microsoft-workloads-on-aws-your-complete-reinvent-2026-guide/)
@@ -28,6 +48,10 @@ Baseline as of November 24, 2026. For each change, the aim is to record release 
 **Open questions.** Is there an ASP.NET Core or legacy .NET example with spec, change review, test execution, CI handoff and deployment? What is supported in Visual Studio versus VS Code? How do daily workflow, controls, model choice and licensing compare with GitHub Copilot, Claude Code and Codex?
 
 **Nov 30, Developer Keynote.** Shared Kiro Crew announced: a team shares one crew of long-running bots with common memory, skills and schedules. Kiro's post says it can be set up from December 1. Each shared crew takes its own Kiro seat and needs IAM Identity Center, everyone in a crew has the same access in this release, and governance controls are listed as coming soon. No .NET content in the keynote. [Recap]({{ '/recaps/2026-11-30-developer/' | relative_url }})
+
+**Dec 1, CEO Keynote.** Kiro was mentioned only in Garman's list of agents AWS builds. Amazon's news brief says Amazon Ergo is available in Kiro. Greenlight ships as a Kiro power, and Quick can hand research to a Kiro session through the new integration. Still no .NET content. [Recap]({{ '/recaps/2026-12-01-ceo/' | relative_url }}), [Greenlight](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-greenlight-preview), [Quick and Kiro](https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-kiro-integration-shared-license/)
+
+**Next test.** Run the same .NET coding task in Kiro with Ergo and with a Claude model, and compare cost and time per accepted change.
 
 ## Models and inference
 
@@ -38,6 +62,18 @@ Baseline as of November 24, 2026. For each change, the aim is to record release 
 **AI cost and FinOps.** Which usage can be assigned to a workload or tenant, how are shared costs allocated, and how do you measure spend per successful outcome? For governance: approval policy, tool permissions, and the evidence an auditor can retrieve. [AWS AI economics playbook](https://builder.aws.com/content/3M1bvIGN9QJ3dxY4T2RSsDaB9EL/aws-reinvent-2026-the-attendee-playbook-ai-track-ai-economics)
 
 **Nov 30, Developer Keynote.** No model launch. A Strands team study was cited showing that the harness alone can double token use for the same model and task. [Recap]({{ '/recaps/2026-11-30-developer/' | relative_url }})
+
+**Dec 1, CEO Keynote.**
+
+- **Amazon Ergo** (generally available): Amazon's first model in a year, open weights, for agentic and coding work. More than 400 output tokens per second on Trainium3, at $1 and $3 per million input and output tokens. US and Global cross-Region inference, weights on Hugging Face, fine-tuning on SageMaker AI. Amazon's per-task figures: 14.3 minutes and $1.41, against 49.9 minutes and $14.12 for Opus 5.5. [Launch post](https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/)
+- **Ergo Turbo on Trainium3SR** (limited preview): up to 2,200 output tokens per second. Pricing to be announced. [Amazon post](https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip)
+- **Bedrock Gateway and smart routing** (gated preview): per-user and per-group model access and dollar limits through IAM, Okta or Entra, fallback models, external providers, and routing of simpler requests to cheaper models. [Launch post](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-gateway-smart-routing-gated-preview/)
+- **AI cost governance in Billing** (no charge): AI spend by model, provider and IAM principal within minutes. Budgets can block new spend only for Bedrock at the account level at launch. [Launch post](https://aws.amazon.com/about-aws/whats-new/2026/12/ai-cost-governance/)
+- **GPT-6 Cyber on Bedrock**: for customers enrolled in OpenAI's Daybreak program, with up to $25 million in AWS credits, $50,000 per eligible customer. [Launch post](https://aws.amazon.com/about-aws/whats-new/2026/12/openai-daybreak-red-6-cyber-blue-6-sol-luna-on-amazon-bedrock/)
+
+[Recap]({{ '/recaps/2026-12-01-ceo/' | relative_url }})
+
+**Next test.** Compare Ergo, an Ergo-then-Claude escalation and a frontier model on the same tasks, measuring cost per successful task. Check that AI cost governance reconciles to billed usage.
 
 ## Customer communication
 
@@ -63,14 +99,61 @@ Using the same synthetic order for both:
 1. Answer the shipping status correctly without transferring the customer.
 2. Block an above-limit refund without issuing it, and route the contact to a person with the order ID, the refund request, and the reason approval is required.
 
+**Dec 1, CEO Keynote.** Outcome 2 is the kind of rule AWS Greenlight is built to enforce: its launch post uses a refund that must pass required checks first as the example, enforced outside the agent. Greenlight could be tested here through AgentCore Gateway, though no Connect integration was announced. Delta's flight rebooking pilot was the keynote example. [Recap]({{ '/recaps/2026-12-01-ceo/' | relative_url }}), [Greenlight](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-greenlight-preview)
+
 ## Microsoft 365 Copilot, Copilot Studio and Foundry
 
 **Baseline.** Microsoft Ignite 2026 announced GA for Office in the Copilot app and Copilot Managed Runtime. Copilot Studio is Microsoft's low-code environment for agents and workflows. Foundry Agent Service supports custom agents and Microsoft 365 publishing. Agent 365 adds governance and inventory across supported agent types. [Ignite Book of News](https://news.microsoft.com/events/ignite/2026/book-of-news), [Copilot Studio](https://learn.microsoft.com/en-gb/microsoft-copilot-studio/fundamentals-what-is-copilot-studio), [Foundry Agent Service](https://learn.microsoft.com/en-us/azure/foundry/agents/overview), [Agent 365](https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/agent-365-integration)
 
 **Open questions.** Does AWS close a current gap for a Microsoft 365 tenant, improve access across mixed systems, or add a viable second option? What are the tenant rollout, licensing, connector and action parity, deployment, identity, governance and operational ownership implications?
 
+**Dec 1, CEO Keynote.** Microsoft came up on stage only as Entra, an identity provider for Bedrock Gateway, and Azure, a cloud Continuum for agents can scan. The Day 2 launches line up against these Microsoft counterparts, in the author's reading:
+
+- **Quick Docs, Sheets and Slides:** Microsoft 365 Copilot in Word, Excel and PowerPoint.
+- **IAM for agents:** Microsoft Entra Agent ID.
+- **Greenlight:** no direct counterpart identified. The closest are policy controls in Foundry and Agent 365.
+- **Bedrock Gateway:** Azure API Management's AI gateway and Azure AI Gateway.
+- **AWS Context:** Fabric IQ, whose ontology is in preview.
+- **AWS Assurance:** Purview Compliance Manager.
+- **Continuum:** Microsoft Defender for Cloud and GitHub Advanced Security.
+
+[Recap]({{ '/recaps/2026-12-01-ceo/' | relative_url }})
+
+## AWS Context and DuckDB analytics
+
+**Baseline.** AWS Context was announced earlier in 2026 and was in preview going into the conference. Athena, EMR and Redshift ran their own engines and SQL dialects.
+
+**Dec 1, CEO Keynote.**
+
+- **AWS Context** (generally available in N. Virginia, Oregon and Ireland): a context graph that maps business terms to governed definitions, joins and trusted queries, served to agents through MCP and improved by expert corrections. Graph creation is free for first-party AWS data services. Ontologies and Snowflake and Databricks connections are in preview, and code repositories are due early next year. BBVA's loan-risk agent went from 54 to 89 percent correct. [Launch post](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-context-is-now-generally-available/)
+- **Amazon Athena powered by DuckDB** (preview in five Regions, GA planned for 2027): up to twice as fast and up to 50 percent cheaper on large datasets. DuckDB SQL becomes the common dialect for AWS analytics, with EMR and Redshift next. [Launch post](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-athena-now-powered-by-duckdb)
+- **DuckDB Scales**: distributed DuckDB queries, first in Athena, with an open source release planned for the first half of 2027. [DuckDB post](https://duckdb.org/2026/12/01/duckdb-scales.html)
+- **Redshift Serverless express configuration** (generally available) and an open source **Redshift extension for DuckDB**. [Express configuration](https://aws.amazon.com/about-aws/whats-new/2026/12/redshift-serverless-express-configuration/), [extension](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-redshift-duckdb-extension/)
+
+[Recap]({{ '/recaps/2026-12-01-ceo/' | relative_url }})
+
+**Open questions.** How does Context enforce source permissions for SharePoint documents, and how does it compare with Fabric IQ for teams whose data is in OneLake? What does an agent's query cost on Athena with DuckDB against Athena version 3 for the same workload?
+
+## AWS Continuum
+
+**Baseline.** AWS Continuum was introduced on June 17. Its code vulnerabilities capability, which validates findings in a sandbox and opens patches as pull requests, has been generally available since October 22. [GA post](https://aws.amazon.com/about-aws/whats-new/2026/10/aws-continuum-for-code-vulnerabilities-is-now-generally-available/)
+
+**Dec 1, CEO Keynote.**
+
+- **Software supply chain** (public preview in three Regions): blocks malicious open source packages and MCP servers before installation. Priced per package evaluation. [Launch post](https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-software-supply-chain-preview/)
+- **Agents** (gated preview): finds agents across AWS, Azure and Google Cloud, including unregistered ones, and flags excess permissions. [Launch post](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-continuum-for-agents-gated-preview/)
+- **Threats** (gated preview): investigates GuardDuty, CloudTrail and Config signals and can quarantine IAM credentials or isolate EC2 instances, starting in a learn mode where a person approves. [Launch post](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-continuum-for-threats-gated-preview/)
+- **Penetration testing** (generally available, formerly AWS Security Agent): continuous testing at deploy time and threat modeling from designs or code. [Launch post](https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-continuous-pentest-ga/)
+- **OpenAI Daybreak integration**: Continuum validates Daybreak findings in Codex against the customer's AWS environment. [Launch post](https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-integrates-openai-daybreak/)
+
+[Recap]({{ '/recaps/2026-12-01-ceo/' | relative_url }})
+
+**Open questions.** What does Continuum for agents report for agents running in Azure, and how does that overlap with Defender for Cloud and Agent 365 inventory? What do the gated previews cost?
+
 ## Glean
 
 **Baseline.** Glean describes permissions-aware enterprise context and Microsoft 365 actions. AWS lists Glean on its Expo tour. [Glean Microsoft 365 integration](https://www.glean.com/connectors/microsoft-365), [AWS Expo tour map](https://pages.awscloud.com/rs/112-TZM-766/images/AWS%2BreInvent%2BExpo%2BTour%2BJP%2B2026.pdf)
 
 **Open questions.** How do search quality across several sources, access-revocation lag, write-back approvals, tenant administration and audit exports compare with Quick and Microsoft 365 Copilot? Where does Glean complement an existing deployment and where does it compete for the same use case?
+
+**Dec 1, CEO Keynote.** Not mentioned. AWS Context now covers some of the same ground for agents, connecting to SharePoint, Google Drive, Confluence and Salesforce, so add it to the comparison.
