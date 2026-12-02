@@ -19,6 +19,8 @@ Baseline as of November 24, 2026. For each change, the aim is to record release 
 
 **Next test.** When the previews open, run the same document and spreadsheet task in Quick and in Microsoft 365 Copilot, and compare what the agent can edit, what a reviewer approves, and the cost.
 
+**Dec 2, Data and AI Keynote.** Users delegated more than 140 million tasks to Quick in 2026, and Quick has handled tens of billions of requests. Quick for industries, posted November 29, is in preview for seven industries, presented on stage with life sciences. Swami Sivasubramanian described Quick researching an evening Slack debate overnight and leaving him a slide by morning. Cox Automotive's finance team cut a three-day CFO deck to an hour with Quick. [Recap]({{ '/recaps/2026-12-02-data-ai/' | relative_url }}), [Quick for industries](https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-for-industry-verticals-preview/)
+
 ## Amazon Bedrock AgentCore
 
 **Baseline.** AgentCore supports deployment and operation of custom agents. AWS published a C# hosting path with `AWS.AgentCore.Hosting` in August. Runtime V2 became the default for new runtimes where supported in November, and the managed harness added Strands defaults and lifecycle hooks. OpenAI-powered Bedrock Managed Agents is a distinct preview path as of this baseline. [C# deployment](https://aws.amazon.com/blogs/developer/building-and-deploying-net-ai-agents-with-amazon-bedrock-agentcore/), [Runtime V2](https://aws.amazon.com/about-aws/whats-new/2026/11/new-agentcore-runtime-default/), [harness update](https://aws.amazon.com/blogs/machine-learning/amazon-bedrock-agentcore-harness-adds-strands-harness-defaults-built-in-tools-and-lifecycle-hooks/), [Managed Agents preview](https://aws.amazon.com/about-aws/whats-new/2026/09/bedrock-managed-agents-preview/)
@@ -41,6 +43,10 @@ Claude Managed Agents for Amazon Bedrock also entered preview the same day, as a
 
 **Still open.** None of these posts mentions the C# hosting path. Test whether a C# agent on AgentCore Runtime can use IAM for agents and a Greenlight rule set, and how Greenlight compares with Entra Agent ID plus Agent 365 controls.
 
+**Dec 2, Data and AI Keynote.** Delta's chief architect described the controls Delta built around its agents, which map onto AgentCore features but were built in-house: on-behalf-of token exchange so the user's identity reaches every tool, one gateway in front of every agent, MCP tool and knowledge base, a single pipeline with gates no team can override, continuous scoring of production sessions, and a kill switch at the gateway that stops an agent within seconds. Delta is adding AWS Greenlight. AWS Context reaches AgentCore agents through MCP. [Recap]({{ '/recaps/2026-12-02-data-ai/' | relative_url }})
+
+**Next test.** Compare Delta's kill switch with what AgentCore Gateway, Agent Registry quarantine and Greenlight provide out of the box, and list what would still have to be built.
+
 ## Kiro and .NET development
 
 **Baseline.** Kiro documents specs, steering and hooks, with IDE, VS Code extension, CLI and web surfaces. AWS teaches .NET modernization with AWS Transform and Kiro in session MAM416, which gives a legacy modernization example alongside the separate C# agent-hosting path. [Kiro docs](https://kiro.dev/docs/), [AWS .NET session guide](https://aws.amazon.com/blogs/modernizing-with-aws/microsoft-workloads-on-aws-your-complete-reinvent-2026-guide/)
@@ -52,6 +58,8 @@ Claude Managed Agents for Amazon Bedrock also entered preview the same day, as a
 **Dec 1, CEO Keynote.** Kiro was mentioned only in Garman's list of agents AWS builds. Amazon's news brief says Amazon Ergo is available in Kiro. Greenlight ships as a Kiro power, and Quick can hand research to a Kiro session through the new integration. Still no .NET content. [Recap]({{ '/recaps/2026-12-01-ceo/' | relative_url }}), [Greenlight](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-greenlight-preview), [Quick and Kiro](https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-kiro-integration-shared-license/)
 
 **Next test.** Run the same .NET coding task in Kiro with Ergo and with a Claude model, and compare cost and time per accepted change.
+
+**Dec 2, Data and AI Keynote.** Kiro has handled nearly 8 billion model requests. AWS Context is reachable from Kiro and Claude Code through MCP. AWS Ops Agent, the successor to DevOps Agent, reviews code changes for risk before production, generally available and free until February 2, 2027. Still no .NET content. [Recap]({{ '/recaps/2026-12-02-data-ai/' | relative_url }}), [code change post](https://aws.amazon.com/about-aws/whats-new/2026/12/ops-agent-code-change-analysis/)
 
 ## Models and inference
 
@@ -119,6 +127,17 @@ Using the same synthetic order for both:
 
 [Recap]({{ '/recaps/2026-12-01-ceo/' | relative_url }})
 
+**Dec 2, Data and AI Keynote.** Microsoft came up only as SharePoint, a source for AWS Context. In the author's reading, the Day 3 launches line up against these Microsoft counterparts:
+
+- **Aurora database branching:** no Azure Database for PostgreSQL equivalent identified.
+- **Aurora data groups:** elastic pools in Azure SQL Database.
+- **Aurora integration with S3 Tables:** Fabric mirroring into OneLake.
+- **Glue Data Catalog and system tables:** Purview Unified Catalog and the OneLake catalog.
+- **Data grants:** OneLake security.
+- **AWS Ops Agent:** Azure SRE Agent and GitHub Copilot code review.
+
+[Recap]({{ '/recaps/2026-12-02-data-ai/' | relative_url }})
+
 ## AWS Context and DuckDB analytics
 
 **Baseline.** AWS Context was announced earlier in 2026 and was in preview going into the conference. Athena, EMR and Redshift ran their own engines and SQL dialects.
@@ -133,6 +152,18 @@ Using the same synthetic order for both:
 [Recap]({{ '/recaps/2026-12-01-ceo/' | relative_url }})
 
 **Open questions.** How does Context enforce source permissions for SharePoint documents, and how does it compare with Fabric IQ for teams whose data is in OneLake? What does an agent's query cost on Athena with DuckDB against Athena version 3 for the same workload?
+
+**Dec 2, Data and AI Keynote.**
+
+- **The Context demo**: with the same model and data, the agent using AWS Context answered an invoice question correctly in one call, with less than half the tool calls and under 25 percent of the tokens. The agent without it took 18 calls and gave the wrong answer. Sivasubramanian described reusable skills built from successful answers, with opt-in, which are not in the launch post.
+- **Aurora** (all preview): [database branching](https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-branching-preview/) for PostgreSQL, [data groups](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-aurora-data-groups/), and [integration with S3 Tables](https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-s3-tables-preview/), which replicates data into Iceberg within minutes.
+- **Catalog**: automatic ingestion from 16 services and [system tables](https://aws.amazon.com/about-aws/whats-new/2026/11/aws-expands-system-tables-20-services/) from 20 services, both generally available since November 29.
+- **DuckDB**: Hannes Mühleisen aggregated 3 billion rows in about two seconds on a laptop. Andy Warfield said Athena powered by DuckDB reaches general availability early next year, when DuckDB Scales is open sourced.
+- **Data grants** (in development): access policy stored with the data and enforced by S3 or a trusted engine, with the policy language due as open source early next year.
+
+[Recap]({{ '/recaps/2026-12-02-data-ai/' | relative_url }})
+
+**Next test.** Ask the same business question of an agent with and without Context and compare answer, tool calls and tokens. Try database branching against a masked copy of a test database.
 
 ## AWS Continuum
 
@@ -149,6 +180,8 @@ Using the same synthetic order for both:
 [Recap]({{ '/recaps/2026-12-01-ceo/' | relative_url }})
 
 **Open questions.** What does Continuum for agents report for agents running in Azure, and how does that overlap with Defender for Cloud and Agent 365 inventory? What do the gated previews cost?
+
+**Dec 2, Data and AI Keynote.** Continuum was not mentioned. [Recap]({{ '/recaps/2026-12-02-data-ai/' | relative_url }})
 
 ## Glean
 

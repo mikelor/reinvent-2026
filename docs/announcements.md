@@ -1,8 +1,8 @@
 ---
 title: Announcements by layer
 permalink: /announcements/
-summary: "Every launch from the Day 1 Developer Keynote and the Day 2 CEO Keynote, placed on the five-layer stack Matt Garman used to organize his keynote, with release status from the launch posts."
-updated: "December 1, 2026"
+summary: "Every launch from the Day 1 Developer, Day 2 CEO and Day 3 Data and AI keynotes, placed on the five-layer stack Matt Garman used to organize his keynote, with release status from the launch posts."
+updated: "December 2, 2026"
 class: by-layer
 ---
 
@@ -11,7 +11,7 @@ class: by-layer
   <figcaption>The layers follow the anchor slide Matt Garman returned to throughout the CEO Keynote. <a href="{{ '/assets/files/reinvent-2026-keynote-announcement-map.pptx' | relative_url }}" download>Download the slide (PowerPoint, 37 KB)</a>, where each chip links to its launch post and the speaker notes list replay timestamps.</figcaption>
 </figure>
 
-Status is from the linked launch posts, checked December 1. Items are placed where they were presented on stage. Garman covered IAM for agents, Greenlight and Assurance under the agent platform as "trust in depth", although they are also governance controls. His stack has no developer-tools layer, so Kiro and Amplify sit with the applications. Full context is in the [Day 1 recap]({{ '/recaps/2026-11-30-developer/' | relative_url }}) and the [Day 2 recap]({{ '/recaps/2026-12-01-ceo/' | relative_url }}).
+Status is from the linked launch posts, checked December 2. Items are placed where they were presented on stage. Garman covered IAM for agents, Greenlight and Assurance under the agent platform as "trust in depth", although they are also governance controls. His stack has no developer-tools layer, so Kiro and Amplify sit with the applications. Day 3 items that were posted before the keynote, such as the catalog and system tables, are labeled Day 3 because that is where they were presented. Full context is in the [Day 1]({{ '/recaps/2026-11-30-developer/' | relative_url }}), [Day 2]({{ '/recaps/2026-12-01-ceo/' | relative_url }}) and [Day 3]({{ '/recaps/2026-12-02-data-ai/' | relative_url }}) recaps.
 
 ## Security and governance
 
@@ -28,6 +28,8 @@ Status is from the linked launch posts, checked December 1. Items are placed whe
 - **Quick Docs.** Day 2, preview from December. Documents where agents edit alongside people. ([launch post](https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-docs-preview/))
 - **Quick Sheets and Quick Slides.** Day 2, preview in January 2027. Spreadsheets and presentations built for people and agents to work on together. ([Amazon post](https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work))
 - **Six months of Quick for attendees.** Day 2, re:Invent offer, claimed through a QR code shown on stage. ([replay, 146:02](https://youtu.be/QIuhcK_r9MQ?t=8762))
+- **Quick for industries.** Day 3, preview in 12 Regions, posted November 29. Industry plugins, agents, skills and connectors for seven industries, including life sciences. ([launch post](https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-for-industry-verticals-preview/))
+- **AWS Ops Agent.** Day 3. The successor to AWS DevOps Agent. Code change risk analysis is generally available and free until February 2, 2027, and the networking and FinOps specialists are in preview. ([Ops Agent blog](https://aws.amazon.com/blogs/mt/aws-ops-agent-evolution-of-aws-devops-agent/), [code change post](https://aws.amazon.com/about-aws/whats-new/2026/12/ops-agent-code-change-analysis/))
 
 ## 04 Agent platform
 
@@ -53,6 +55,11 @@ Status is from the linked launch posts, checked December 1. Items are placed whe
 - **AWS Context.** Day 2, generally available in three Regions. A context graph that maps business terms to governed definitions for agents, free to create for AWS data services. ([launch post](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-context-is-now-generally-available/))
 - **Redshift Serverless express configuration.** Day 2, generally available. Runs SQL in about two seconds with no compute or networking setup. ([launch post](https://aws.amazon.com/about-aws/whats-new/2026/12/redshift-serverless-express-configuration/))
 - **AWS Glue Graviton workers.** Generally available, announced November 29 and highlighted on Day 2. Up to 30 percent faster at a 10 percent lower price than x86 workers. ([launch post](https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-graviton-processors-lower-costs/))
+- **Database branching for Aurora PostgreSQL.** Day 3, preview in three Regions. Each agent gets an isolated, masked copy-on-write branch of production that scales to zero when idle. ([launch post](https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-branching-preview/))
+- **Data groups for Amazon Aurora.** Day 3, preview in the RDS Database Preview Environment. More than a thousand small databases in one cluster, each with its own encryption key and restore. ([launch post](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-aurora-data-groups/))
+- **Aurora PostgreSQL integration with S3 Tables.** Day 3, preview. Continuous replication into Iceberg tables within minutes, with no pipeline to build. ([launch post](https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-s3-tables-preview/))
+- **Glue Data Catalog ingestion and system tables.** Day 3, generally available, posted November 29. Automatic metadata ingestion from 16 services and more than 100 system tables from 20 services as Iceberg tables in your account. ([catalog post](https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-data-catalog-semantic-search/), [system tables post](https://aws.amazon.com/about-aws/whats-new/2026/11/aws-expands-system-tables-20-services/))
+- **Data grants.** Day 3, in development. Access policy stored with the data and enforced by S3 or by an engine the policy trusts. The policy language is due as open source early next year. ([replay, 77:43](https://youtu.be/ELLEbQ2o83M?t=4663))
 
 ## 01 AI chips and compute infrastructure
 
