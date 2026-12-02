@@ -7,7 +7,7 @@ class: by-layer
 ---
 
 <figure>
-  <a href="{{ '/assets/img/keynote-announcement-map.png' | relative_url }}"><img src="{{ '/assets/img/keynote-announcement-map.png' | relative_url }}" alt="Slide titled re:Invent 2026 keynotes: where each announcement fits. Six rows, from top to bottom: Security and Governance, 05 Agentic Applications, 04 Agent Platform, 03 Inference, 02 Data Foundation, 01 AI Chips and Compute Infrastructure. Each row holds announcement chips colored by status: green for generally available, blue for preview, outlined for gated or limited preview, dashed for coming later."></a>
+  <a href="{{ '/assets/img/keynote-announcement-map.png' | relative_url }}"><img src="{{ '/assets/img/keynote-announcement-map.png' | relative_url }}" alt="Slide titled AWS re:Invent 2026 Keynote Announcements. Six rows, from top to bottom: Security and Governance, 05 Agentic Applications, 04 Agent Platform, 03 Inference, 02 Data Foundation, 01 AI Chips and Compute Infrastructure. Each row holds announcement chips colored by status: green for generally available, blue for preview, outlined for gated or limited preview, dashed for coming later."></a>
   <figcaption>The layers follow the anchor slide Matt Garman returned to throughout the CEO Keynote. <a href="{{ '/assets/files/reinvent-2026-keynote-announcement-map.pptx' | relative_url }}" download>Download the slide (PowerPoint, 37 KB)</a>, where each chip links to its launch post and the speaker notes list replay timestamps.</figcaption>
 </figure>
 
