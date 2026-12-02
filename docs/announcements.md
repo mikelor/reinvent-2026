@@ -3,6 +3,7 @@ title: Announcements by layer
 permalink: /announcements/
 summary: "Every launch from the Day 1 Developer Keynote and the Day 2 CEO Keynote, placed on the five-layer stack Matt Garman used to organize his keynote, with release status from the launch posts."
 updated: "December 1, 2026"
+class: by-layer
 ---
 
 <figure>

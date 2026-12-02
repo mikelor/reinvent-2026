@@ -80,6 +80,9 @@ h4 { font-size: 1.05rem; font-weight: 700; margin: 1.5rem 0 0.4rem; }
 .alt-link { margin: 1.25rem 0 0; font-weight: 600; }
 .status-note { margin: 1.5rem 0 0; padding: 0.9rem 1.1rem; max-width: var(--measure); background: var(--surface); border-left: 4px solid var(--rose); font-size: 0.975rem; }
 
+/* Announcements by layer: product names stand out from the description */
+.by-layer .prose li > strong:first-child { color: var(--teal); }
+
 /* Long-form content */
 .prose { padding-bottom: 5rem; }
 .prose > * { max-width: var(--measure); }
@@ -105,7 +108,8 @@ h4 { font-size: 1.05rem; font-weight: 700; margin: 1.5rem 0 0.4rem; }
 .home-head h1 { max-width: 16ch; }
 .home-intro { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 2rem 3rem; align-items: center; }
 @media (max-width: 54rem) { .home-intro { grid-template-columns: 1fr; } }
-.home-map { display: block; color: var(--ink); text-decoration: none; }
+.home-map { display: block; width: 100%; max-width: 34rem; justify-self: end; color: var(--ink); text-decoration: none; }
+@media (max-width: 54rem) { .home-map { justify-self: start; } }
 .home-map img { display: block; width: 100%; height: auto; border: 1px solid var(--rule); border-radius: 8px; }
 .home-map span { display: block; margin-top: 0.6rem; font-weight: 600; color: var(--rose); }
 .home-map:hover span { text-decoration: underline; text-underline-offset: 0.18em; }
