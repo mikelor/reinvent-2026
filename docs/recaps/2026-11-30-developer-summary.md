@@ -20,10 +20,10 @@ alt_label: "Read the full recap"
 
 ### From code to a live app with Amplify
 
-- **The new AWS Amplify.** Hosting, PostgreSQL, sign-in and a data API in one service. Local development needs no AWS account, and it is available now in nine Regions with a free Basic plan. ([10:57](https://youtu.be/4AiKCcx825g?t=657), [launch post](https://aws.amazon.com/about-aws/whats-new/2026/11/reintroducing-aws-amplify-for-web-apps/), [local development docs](https://docs.aws.amazon.com/amplify/latest/userguide/backend-local.html))
+- **The new AWS Amplify.**{: .product} Hosting, PostgreSQL, sign-in and a data API in one service. Local development needs no AWS account, and it is available now in nine Regions with a free Basic plan. ([10:57](https://youtu.be/4AiKCcx825g?t=657), [launch post](https://aws.amazon.com/about-aws/whats-new/2026/11/reintroducing-aws-amplify-for-web-apps/), [local development docs](https://docs.aws.amazon.com/amplify/latest/userguide/backend-local.html))
 - **Agents do the setup.** Eric Johnson had Claude Code wire up the database and sign-in using an Amplify skill from the Agent Toolkit for AWS that works with any coding agent. ([13:39](https://youtu.be/4AiKCcx825g?t=819))
 - **Safe deployments.** Preview environments, canary and linear gradual rollouts for production, and one-step rollback to any of the last 50 deployments. ([17:34](https://youtu.be/4AiKCcx825g?t=1054), [gradual deployments docs](https://docs.aws.amazon.com/amplify/latest/userguide/deploy-your-app-gradual-deployments.html))
-- **Lambda Web Functions underneath.** Amplify runs server code on Lambda Web Functions, which serve concurrent requests and scale to zero. Presented as new, but launched October 12. ([20:14](https://youtu.be/4AiKCcx825g?t=1214), [launch post](https://aws.amazon.com/about-aws/whats-new/2026/10/aws-lambda-web-functions/))
+- **Lambda Web Functions underneath.**{: .product} Amplify runs server code on Lambda Web Functions, which serve concurrent requests and scale to zero. Presented as new, but launched October 12. ([20:14](https://youtu.be/4AiKCcx825g?t=1214), [launch post](https://aws.amazon.com/about-aws/whats-new/2026/10/aws-lambda-web-functions/))
 
 ### Frontier engineering: new habits for working with agents
 
@@ -32,13 +32,13 @@ alt_label: "Read the full recap"
 
 ### Kiro crews for teams
 
-- **Kiro Crew.** Long-running bots, each with a goal, memory and its own sessions, shown triaging issues and pull requests on a schedule. ([30:17](https://youtu.be/4AiKCcx825g?t=1817))
-- **Shared Kiro Crew.** A team shares one crew's memory, skills and schedules, so one developer's correction teaches everyone. Available from December 1. Governance controls are coming soon. ([35:37](https://youtu.be/4AiKCcx825g?t=2137), [Kiro post](https://kiro.dev/blog/crew-for-teams/))
+- **Kiro Crew.**{: .product} Long-running bots, each with a goal, memory and its own sessions, shown triaging issues and pull requests on a schedule. ([30:17](https://youtu.be/4AiKCcx825g?t=1817))
+- **Shared Kiro Crew.**{: .product} A team shares one crew's memory, skills and schedules, so one developer's correction teaches everyone. Available from December 1. Governance controls are coming soon. ([35:37](https://youtu.be/4AiKCcx825g?t=2137), [Kiro post](https://kiro.dev/blog/crew-for-teams/))
 
 ### Cutting agent cost with the harness
 
 - **The harness drives cost.** A Strands study of about 94,000 trials found the harness alone can double token use for the same model and task. ([37:30](https://youtu.be/4AiKCcx825g?t=2250), [Strands study](https://strandsagents.com/blog/we-ran-94000-trials-to-measure-the-cost-of-harness-choice/))
-- **Strands harness for Rust.** Rust joins Python and TypeScript as a v0.1.0 developer preview. A tuned demo agent used 77,000 tokens instead of 245,000. ([38:45](https://youtu.be/4AiKCcx825g?t=2325), [Rust post](https://strandsagents.com/blog/strands-agents-rust-harness-sdk/))
+- **Strands harness for Rust.**{: .product} Rust joins Python and TypeScript as a v0.1.0 developer preview. A tuned demo agent used 77,000 tokens instead of 245,000. ([38:45](https://youtu.be/4AiKCcx825g?t=2325), [Rust post](https://strandsagents.com/blog/strands-agents-rust-harness-sdk/))
 
 ### Keeping agents inside their boundaries
 
@@ -47,8 +47,8 @@ alt_label: "Read the full recap"
 
 ### Quality at agent speed
 
-- **AWS Emulator.** A local emulator of the AWS APIs that needs no account or network, built entirely by autonomous agents. ([56:15](https://youtu.be/4AiKCcx825g?t=3375), [Amazon post](https://www.aboutamazon.com/news/aws/how-autonomous-ai-agents-built-aws-emulator), [repository](https://github.com/aws/aws-emulator))
-- **Project C2.** Agents plus automated reasoning find concurrency bugs and produce a test that reproduces each one. AWS says it found nearly 800 bugs in 22 open source databases and storage systems. Gated preview. ([65:05](https://youtu.be/4AiKCcx825g?t=3905), [67:55](https://youtu.be/4AiKCcx825g?t=4075), [product page](https://aws.amazon.com/ai/agentic-ai/c2/))
+- **AWS Emulator.**{: .product} A local emulator of the AWS APIs that needs no account or network, built entirely by autonomous agents. ([56:15](https://youtu.be/4AiKCcx825g?t=3375), [Amazon post](https://www.aboutamazon.com/news/aws/how-autonomous-ai-agents-built-aws-emulator), [repository](https://github.com/aws/aws-emulator))
+- **Project C2.**{: .product} Agents plus automated reasoning find concurrency bugs and produce a test that reproduces each one. AWS says it found nearly 800 bugs in 22 open source databases and storage systems. Gated preview. ([65:05](https://youtu.be/4AiKCcx825g?t=3905), [67:55](https://youtu.be/4AiKCcx825g?t=4075), [product page](https://aws.amazon.com/ai/agentic-ai/c2/))
 
 ### Community and the Now Go Build Award
 
