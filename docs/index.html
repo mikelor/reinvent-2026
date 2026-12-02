@@ -5,8 +5,16 @@ layout: default
 {% assign latest = recaps | first %}
 
 <section class="wrap home-head">
-  <h1>AWS re:Invent 2026, one keynote at a time</h1>
-  <p class="lede">Notes from Las Vegas, November 30 to December 4. Each recap covers what was announced, what the demos actually showed, and how it compares with Microsoft for teams building agents and .NET software.</p>
+  <div class="home-intro">
+    <div>
+      <h1>AWS re:Invent 2026, one keynote at a time</h1>
+      <p class="lede">Notes from Las Vegas, November 30 to December 4. Each recap covers what was announced, what the demos actually showed, and how it compares with Microsoft for teams building agents and .NET software.</p>
+    </div>
+    <a class="home-map" href="{{ '/announcements/' | relative_url }}">
+      <img src="{{ '/assets/img/keynote-announcement-map.png' | relative_url }}" alt="Slide placing each Day 1 and Day 2 keynote announcement on Matt Garman's five-layer stack, colored by release status.">
+      <span>Announcements by layer: every Day 1 and Day 2 launch on Garman's stack</span>
+    </a>
+  </div>
 
   <ol class="week" aria-label="Keynote schedule">
     {% for k in site.data.keynotes %}
