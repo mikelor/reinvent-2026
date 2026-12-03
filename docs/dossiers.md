@@ -65,6 +65,8 @@ Claude Managed Agents for Amazon Bedrock also entered preview the same day, as a
 
 **Dec 2, Data and AI Keynote.** Kiro has handled nearly 8 billion model requests. AWS Context is reachable from Kiro and Claude Code through MCP. AWS Ops Agent, the successor to DevOps Agent, reviews code changes for risk before production, generally available and free until February 2, 2027. Still no .NET content. [Recap]({{ '/recaps/2026-12-02-data-ai/' | relative_url }}), [code change post](https://aws.amazon.com/about-aws/whats-new/2026/12/ops-agent-code-change-analysis/)
 
+**Dec 3, Technical Innovations Keynote.** Kiro, C# and .NET were not mentioned. For .NET teams the relevant items are EBS adaptive volumes for Windows Server storage, if Windows sends TRIM to EBS, and Wood's case for choosing coding models by cost per completed task. [Recap]({{ '/recaps/2026-12-03-technical-innovations/' | relative_url }})
+
 ## Models and inference
 
 **Baseline.** Bedrock publishes model IDs and Region and inference options for Amazon, Anthropic, OpenAI and other providers. AWS has already announced GA for OpenAI model access and Codex on Bedrock. Managed Agents is tracked separately, and SageMaker AI when the story is custom training or hosting. [Bedrock regional model catalog](https://docs.aws.amazon.com/bedrock/latest/userguide/models-region-compatibility.html), [OpenAI model access and Codex release](https://aws.amazon.com/blogs/machine-learning/openai-models-and-codex-on-amazon-bedrock-are-now-generally-available/), [AWS AI/ML stack](https://aws.amazon.com/blogs/machine-learning/the-attendees-guide-to-the-aws-reinvent-2026-ai-ml-track/)
@@ -86,6 +88,8 @@ Claude Managed Agents for Amazon Bedrock also entered preview the same day, as a
 [Recap]({{ '/recaps/2026-12-01-ceo/' | relative_url }})
 
 **Next test.** Compare Ergo, an Ergo-then-Claude escalation and a frontier model on the same tasks, measuring cost per successful task. Check that AI cost governance reconciles to billed usage.
+
+**Dec 3, Technical Innovations Keynote.** Matt Wood asked teams to judge models by the time and cost of a completed task, not by tokens, and used Ergo as the example: about 3.5 times faster at a tenth of the cost of leading proprietary models per task, with no models or tasks named. The Bedrock model card gives 1.1 trillion total and 55 billion active parameters. Trainium4 details: 10 times Trainium3's compute, five times the memory bandwidth and CPTC quantization in hardware, expected in the second half of 2027. [Recap]({{ '/recaps/2026-12-03-technical-innovations/' | relative_url }})
 
 ## Customer communication
 
@@ -144,6 +148,8 @@ Using the same synthetic order for both:
 
 **Dec 2, Partner Keynote.** Microsoft was not mentioned. Counterparts for the partner launches, in the author's reading: Azure Accelerate for migration funding, Microsoft AI Cloud Partner Program specializations for the FDE competency, Microsoft Marketplace for agent mode, and Partner Center for seller tools. [Recap]({{ '/recaps/2026-12-02-partner/' | relative_url }})
 
+**Dec 3, Technical Innovations Keynote.** Microsoft was not mentioned. Counterparts, in the author's reading: Azure managed disks still bill by provisioned size where EBS adaptive volumes bill for data stored; Prompt Shields and Defender for Cloud AI threat protection against Security Threat Check; Maia accelerators against Trainium4. [Recap]({{ '/recaps/2026-12-03-technical-innovations/' | relative_url }})
+
 ## AWS Context and DuckDB analytics
 
 **Baseline.** AWS Context was announced earlier in 2026 and was in preview going into the conference. Athena, EMR and Redshift ran their own engines and SQL dialects.
@@ -188,6 +194,8 @@ Using the same synthetic order for both:
 **Open questions.** What does Continuum for agents report for agents running in Azure, and how does that overlap with Defender for Cloud and Agent 365 inventory? What do the gated previews cost?
 
 **Dec 2, Data and AI Keynote.** Continuum was not mentioned. [Recap]({{ '/recaps/2026-12-02-data-ai/' | relative_url }})
+
+**Dec 3, Technical Innovations Keynote.** Amy Herzog said supply chain incidents in AWS's tracking nearly tripled year over year. Project Package Hound, internal, inspects more than 40,000 new package versions a day and has flagged nearly 8,000 as malicious since May; Continuum for software supply chain is the customer product for the same problem. Security Threat Check in Bedrock Guardrails checks an agent's next action, with no launch post yet, and MadPot now includes MCP decoys. [MadPot post](https://www.aboutamazon.com/news/aws/aws-madpot-ai-threat-intelligence), [Recap]({{ '/recaps/2026-12-03-technical-innovations/' | relative_url }})
 
 ## Glean
 

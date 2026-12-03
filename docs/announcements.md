@@ -1,21 +1,22 @@
 ---
 title: Announcements by layer
 permalink: /announcements/
-summary: "Every launch from the Developer, CEO, Data and AI, and Partner keynotes, placed on the five-layer stack Matt Garman used to organize his keynote, with release status from the launch posts."
+summary: "Every launch from the Developer, CEO, Data and AI, Partner and Technical Innovations keynotes, placed on the five-layer stack Matt Garman used to organize his keynote, with release status from the launch posts."
 updated: "December 3, 2026"
 class: by-layer
 ---
 
 <figure>
   <a href="{{ '/assets/img/keynote-announcement-map.png' | relative_url }}"><img src="{{ '/assets/img/keynote-announcement-map.png' | relative_url }}" alt="Slide titled AWS re:Invent 2026 Keynote Announcements. Six rows, from top to bottom: Security and Governance, 05 Agentic Applications, 04 Agent Platform, 03 Inference, 02 Data Foundation, 01 AI Chips and Compute Infrastructure. Each row holds announcement chips colored by status: green for generally available, blue for preview, outlined for gated or limited preview, dashed for coming later."></a>
-  <figcaption>The layers follow the anchor slide Matt Garman returned to throughout the CEO Keynote. <a href="{{ '/assets/files/reinvent-2026-keynote-announcement-map.pptx' | relative_url }}" download>Download the slide (PowerPoint, 37 KB)</a>, where each chip links to its launch post and the speaker notes list replay timestamps.</figcaption>
+  <figcaption>The layers follow the anchor slide Matt Garman returned to throughout the CEO Keynote. <a href="{{ '/assets/files/reinvent-2026-keynote-announcement-map.pptx' | relative_url }}" download>Download the slide (PowerPoint, 38 KB)</a>, where each chip links to its launch post and the speaker notes list replay timestamps.</figcaption>
 </figure>
 
-Status is from the linked launch posts, checked December 3. Items are placed where they were presented on stage. Garman covered IAM for agents, Greenlight and Assurance under the agent platform as "trust in depth", although they are also governance controls. His stack has no developer-tools layer, so Kiro and Amplify sit with the applications. Day 3 items that were posted before the keynote, such as the catalog and system tables, are labeled Day 3 because that is where they were presented. "Day 3 Partner" marks launches presented in the Partner Keynote on the afternoon of December 2. Full context is in the [Day 1]({{ '/recaps/2026-11-30-developer/' | relative_url }}), [Day 2]({{ '/recaps/2026-12-01-ceo/' | relative_url }}), [Day 3 Data and AI]({{ '/recaps/2026-12-02-data-ai/' | relative_url }}) and [Day 3 Partner]({{ '/recaps/2026-12-02-partner/' | relative_url }}) recaps.
+Status is from the linked launch posts, checked December 3. Items are placed where they were presented on stage. Garman covered IAM for agents, Greenlight and Assurance under the agent platform as "trust in depth", although they are also governance controls. His stack has no developer-tools layer, so Kiro and Amplify sit with the applications. Day 3 items that were posted before the keynote, such as the catalog and system tables, are labeled Day 3 because that is where they were presented. "Day 3 Partner" marks launches presented in the Partner Keynote on the afternoon of December 2. "Day 4" marks the Technical Innovations Keynote on December 3, which was mostly about how AWS builds and runs its infrastructure, so it added only two items. Full context is in the [Day 1]({{ '/recaps/2026-11-30-developer/' | relative_url }}), [Day 2]({{ '/recaps/2026-12-01-ceo/' | relative_url }}), [Day 3 Data and AI]({{ '/recaps/2026-12-02-data-ai/' | relative_url }}), [Day 3 Partner]({{ '/recaps/2026-12-02-partner/' | relative_url }}) and [Day 4 Technical Innovations]({{ '/recaps/2026-12-03-technical-innovations/' | relative_url }}) recaps.
 
 ## Security and governance
 
 - **AWS Continuum for software supply chain.** Day 2, preview. Blocks malicious open source packages and MCP servers before they are installed. ([launch post](https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-software-supply-chain-preview/))
+- **Security Threat Check in Bedrock Guardrails.** Day 4, no launch post or release status found. Checks the action an agent is about to take for malicious commands, destinations known from threat intelligence and actions that break your security rules. ([replay, 100:04](https://youtu.be/21BVC7VKge8?t=6004))
 - **AWS Continuum for agents.** Day 2, gated preview. Finds agents running across AWS, Azure and Google Cloud, including unregistered ones, and flags permissions broader than the agent's job. ([launch post](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-continuum-for-agents-gated-preview/))
 - **AWS Continuum for threats.** Day 2, gated preview. Investigates GuardDuty, CloudTrail and Config signals and can quarantine IAM credentials or isolate EC2 instances, with a person approving each action at first. ([launch post](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-continuum-for-threats-gated-preview/))
 - **AWS Continuum for penetration testing.** Day 2, generally available. Continuous penetration testing at deploy time and threat modeling from designs or code. Formerly AWS Security Agent. ([launch post](https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-continuous-pentest-ga/))
@@ -70,7 +71,8 @@ Status is from the linked launch posts, checked December 3. Items are placed whe
 - **Graviton5 instances.** Day 2. I9g, I9ge, X9g and X9gd are generally available, and X9gdz for chip design is in preview. ([X9g post](https://aws.amazon.com/about-aws/whats-new/2026/12/memory-optimized-ec2-x9g-x9gd-instances/), [I9g post](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-i9g-and-i9ge-instances/))
 - **P7-VeraRubin UltraServers and P7-Rubin instances.** Day 2, generally available through EC2 Capacity Blocks. ([launch post](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-p7-verarubin-rubin-available/))
 - **Trainium3SR.** Day 2, limited preview. An SRAM-based chip that works with Trainium3 to speed up response generation. ([Amazon post](https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip))
-- **Trainium4 UltraServers.** Announced in 2025, with an update on Day 2: on track for 10 times Trainium3's compute, expected in production in the second half of 2027. ([replay, 60:43](https://youtu.be/QIuhcK_r9MQ?t=3643))
+- **Trainium4 UltraServers.** Announced in 2025, with an update on Day 2: on track for 10 times Trainium3's compute, expected in production in the second half of 2027. On Day 4, more detail: five times the memory bandwidth, twice the memory capacity, more than 1,000 chips per scale-up domain and CPTC quantization in hardware. ([replay, 60:43](https://youtu.be/QIuhcK_r9MQ?t=3643), [Day 4 replay, 60:11](https://youtu.be/21BVC7VKge8?t=3611), [Amazon post](https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip))
+- **EBS adaptive volumes.** Day 4, available in most Regions, posted November 30. gp3a and io2a volumes bill for the data stored rather than the size provisioned, using TRIM from the guest operating system. ([launch post](https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-adaptive-volumes/))
 
 ## Partner programs
 
@@ -85,3 +87,11 @@ These were announced or presented at the Partner Keynote. They are programs rath
 ## Shown but not new
 
 These appeared in the keynotes but launched earlier, so they are not on the slide: Lambda Web Functions (October 12), AWS Continuum for code vulnerabilities (generally available October 22), AWS Emulator (November 11) and Nitro Sandboxes (November).
+
+From the Day 4 Technical Innovations Keynote, these are internal systems, partner work or earlier commitments rather than products in the stack:
+
+- **Resilient network graphs, the shuffle box and Spraypoint.** AWS's data center network design, first described in May. ([replay, 84:59](https://youtu.be/21BVC7VKge8?t=5099))
+- **Project Package Hound.** AWS's internal package scanning, whose findings protect customer workloads at no extra cost. ([replay, 94:53](https://youtu.be/21BVC7VKge8?t=5693))
+- **MadPot MCP decoys.** Honeypots that look like MCP servers. ([Amazon post](https://www.aboutamazon.com/news/aws/aws-madpot-ai-threat-intelligence))
+- **Odyssey-3.** Odyssey's world model, trained on Trainium3, with public release due in the coming weeks. ([Odyssey post](https://odyssey.systems/introducing-odyssey-3))
+- **Carbon intensity goal and Built Together.** Amazon's 2030 electricity goal (November 17) and its program for data center communities (October 2). ([carbon goal post](https://www.aboutamazon.com/news/sustainability/amazon-carbon-intensity-goal-electricity-emissions), [Built Together post](https://aboutamazon.com/news/company-news/amazon-data-centers-built-together))
