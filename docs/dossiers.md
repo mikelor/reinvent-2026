@@ -21,6 +21,8 @@ Baseline as of November 24, 2026. For each change, the aim is to record release 
 
 **Dec 2, Data and AI Keynote.** Users delegated more than 140 million tasks to Quick in 2026, and Quick has handled tens of billions of requests. Quick for industries, posted November 29, is in preview for seven industries, presented on stage with life sciences. Swami Sivasubramanian described Quick researching an evening Slack debate overnight and leaving him a slide by morning. Cox Automotive's finance team cut a three-day CFO deck to an hour with Quick. [Recap]({{ '/recaps/2026-12-02-data-ai/' | relative_url }}), [Quick for industries](https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-for-industry-verticals-preview/)
 
+**Dec 2, Partner Keynote.** Salesforce's plugin for Quick, in beta, lets Quick agents work in Salesforce records within existing permissions, and Tableau and Informatica plugins are generally available. Ruba Borno said more than 40 ISVs have integrated with Quick. Matt Yanchyshyn ran the partner seller workflow in Quick: listing drafts, lead insights, co-sell plans and renewal risk. [Recap]({{ '/recaps/2026-12-02-partner/' | relative_url }}), [Salesforce post](https://www.salesforce.com/news/stories/salesforce-aws-trusted-business-context-for-ai/)
+
 ## Amazon Bedrock AgentCore
 
 **Baseline.** AgentCore supports deployment and operation of custom agents. AWS published a C# hosting path with `AWS.AgentCore.Hosting` in August. Runtime V2 became the default for new runtimes where supported in November, and the managed harness added Strands defaults and lifecycle hooks. OpenAI-powered Bedrock Managed Agents is a distinct preview path as of this baseline. [C# deployment](https://aws.amazon.com/blogs/developer/building-and-deploying-net-ai-agents-with-amazon-bedrock-agentcore/), [Runtime V2](https://aws.amazon.com/about-aws/whats-new/2026/11/new-agentcore-runtime-default/), [harness update](https://aws.amazon.com/blogs/machine-learning/amazon-bedrock-agentcore-harness-adds-strands-harness-defaults-built-in-tools-and-lifecycle-hooks/), [Managed Agents preview](https://aws.amazon.com/about-aws/whats-new/2026/09/bedrock-managed-agents-preview/)
@@ -46,6 +48,8 @@ Claude Managed Agents for Amazon Bedrock also entered preview the same day, as a
 **Dec 2, Data and AI Keynote.** Delta's chief architect described the controls Delta built around its agents, which map onto AgentCore features but were built in-house: on-behalf-of token exchange so the user's identity reaches every tool, one gateway in front of every agent, MCP tool and knowledge base, a single pipeline with gates no team can override, continuous scoring of production sessions, and a kill switch at the gateway that stops an agent within seconds. Delta is adding AWS Greenlight. AWS Context reaches AgentCore agents through MCP. [Recap]({{ '/recaps/2026-12-02-data-ai/' | relative_url }})
 
 **Next test.** Compare Delta's kill switch with what AgentCore Gateway, Agent Registry quarantine and Greenlight provide out of the box, and list what would still have to be built.
+
+**Dec 2, Partner Keynote.** Partner case studies built on AgentCore: Cognizant's supervisor agent and 28 specialized agents for AbbVie's clinical trial data, Zero&One (NTT DATA) with four agents for Dataflow Group's credential checks, and Presidio's internal AI platform and Argus security agents. A new Forward Deployed Engineering competency lists 22 partners that take agentic AI to production. [Recap]({{ '/recaps/2026-12-02-partner/' | relative_url }}), [FDE competency](https://aws.amazon.com/about-aws/whats-new/2026/11/fde-competency-services-partners/)
 
 ## Kiro and .NET development
 
@@ -137,6 +141,8 @@ Using the same synthetic order for both:
 - **AWS Ops Agent:** Azure SRE Agent and GitHub Copilot code review.
 
 [Recap]({{ '/recaps/2026-12-02-data-ai/' | relative_url }})
+
+**Dec 2, Partner Keynote.** Microsoft was not mentioned. Counterparts for the partner launches, in the author's reading: Azure Accelerate for migration funding, Microsoft AI Cloud Partner Program specializations for the FDE competency, Microsoft Marketplace for agent mode, and Partner Center for seller tools. [Recap]({{ '/recaps/2026-12-02-partner/' | relative_url }})
 
 ## AWS Context and DuckDB analytics
 

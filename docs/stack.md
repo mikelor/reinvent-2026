@@ -33,7 +33,7 @@ Glean belongs beside the work-surface and context rows for cross-application sea
 
 ## What the conference changed
 
-Release status is from the vendor launch posts linked in each recap, checked December 2.
+Release status is from the vendor launch posts linked in each recap, checked December 3.
 
 | Date | Layer | Change and release status | Source | Decision affected |
 | --- | --- | --- | --- | --- |
@@ -48,3 +48,4 @@ Release status is from the vendor launch posts linked in each recap, checked Dec
 | Dec 2 | 4. Context and actions | Three Aurora previews for agents: database branching for PostgreSQL, data groups, and continuous replication into S3 Tables. Data grants, which store access policy with the data, are in development with the policy language due as open source early next year. | [Data and AI Keynote recap]({{ '/recaps/2026-12-02-data-ai/' | relative_url }}) | Whether agents can safely test against production data, and whether one data policy can follow data into every engine and agent-built app. |
 | Dec 2 | Across layers | AWS Ops Agent replaces DevOps Agent. Code change risk analysis is generally available and free until February 2, 2027. Networking and FinOps specialists are in preview. | [Data and AI Keynote recap]({{ '/recaps/2026-12-02-data-ai/' | relative_url }}) | Who reviews agent-written changes before production, compared with Azure SRE Agent and GitHub Copilot code review. |
 | Dec 2 | 1. Work surfaces | Quick for industries is in preview for seven industries, posted November 29 and presented with life sciences. | [Data and AI Keynote recap]({{ '/recaps/2026-12-02-data-ai/' | relative_url }}) | Whether industry packages give Quick an edge over Microsoft 365 Copilot agents in regulated sectors. |
+| Dec 2 | Across layers | Partner Keynote: a Forward Deployed Engineering competency with 22 partners, agentic MAP funding in AWS Transform, and AWS Marketplace agent mode for finding, vetting and buying software, including through MCP. | [Partner Keynote recap]({{ '/recaps/2026-12-02-partner/' | relative_url }}) | Which partner to choose for getting agents into production, and how software for agents is bought and approved. |

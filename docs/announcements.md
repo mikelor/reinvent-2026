@@ -1,8 +1,8 @@
 ---
 title: Announcements by layer
 permalink: /announcements/
-summary: "Every launch from the Day 1 Developer, Day 2 CEO and Day 3 Data and AI keynotes, placed on the five-layer stack Matt Garman used to organize his keynote, with release status from the launch posts."
-updated: "December 2, 2026"
+summary: "Every launch from the Developer, CEO, Data and AI, and Partner keynotes, placed on the five-layer stack Matt Garman used to organize his keynote, with release status from the launch posts."
+updated: "December 3, 2026"
 class: by-layer
 ---
 
@@ -11,7 +11,7 @@ class: by-layer
   <figcaption>The layers follow the anchor slide Matt Garman returned to throughout the CEO Keynote. <a href="{{ '/assets/files/reinvent-2026-keynote-announcement-map.pptx' | relative_url }}" download>Download the slide (PowerPoint, 37 KB)</a>, where each chip links to its launch post and the speaker notes list replay timestamps.</figcaption>
 </figure>
 
-Status is from the linked launch posts, checked December 2. Items are placed where they were presented on stage. Garman covered IAM for agents, Greenlight and Assurance under the agent platform as "trust in depth", although they are also governance controls. His stack has no developer-tools layer, so Kiro and Amplify sit with the applications. Day 3 items that were posted before the keynote, such as the catalog and system tables, are labeled Day 3 because that is where they were presented. Full context is in the [Day 1]({{ '/recaps/2026-11-30-developer/' | relative_url }}), [Day 2]({{ '/recaps/2026-12-01-ceo/' | relative_url }}) and [Day 3]({{ '/recaps/2026-12-02-data-ai/' | relative_url }}) recaps.
+Status is from the linked launch posts, checked December 3. Items are placed where they were presented on stage. Garman covered IAM for agents, Greenlight and Assurance under the agent platform as "trust in depth", although they are also governance controls. His stack has no developer-tools layer, so Kiro and Amplify sit with the applications. Day 3 items that were posted before the keynote, such as the catalog and system tables, are labeled Day 3 because that is where they were presented. "Day 3 Partner" marks launches presented in the Partner Keynote on the afternoon of December 2. Full context is in the [Day 1]({{ '/recaps/2026-11-30-developer/' | relative_url }}), [Day 2]({{ '/recaps/2026-12-01-ceo/' | relative_url }}), [Day 3 Data and AI]({{ '/recaps/2026-12-02-data-ai/' | relative_url }}) and [Day 3 Partner]({{ '/recaps/2026-12-02-partner/' | relative_url }}) recaps.
 
 ## Security and governance
 
@@ -29,6 +29,9 @@ Status is from the linked launch posts, checked December 2. Items are placed whe
 - **Quick Sheets and Quick Slides.** Day 2, preview in January 2027. Spreadsheets and presentations built for people and agents to work on together. ([Amazon post](https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work))
 - **Six months of Quick for attendees.** Day 2, re:Invent offer, claimed through a QR code shown on stage. ([replay, 146:02](https://youtu.be/QIuhcK_r9MQ?t=8762))
 - **Quick for industries.** Day 3, preview in 12 Regions, posted November 29. Industry plugins, agents, skills and connectors for seven industries, including life sciences. ([launch post](https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-for-industry-verticals-preview/))
+- **Agentic MAP in AWS Transform.** Day 3 Partner, available since November 17. Migration Acceleration Program benefits run as one agentic workflow, from deal qualification to partner cash and customer credits paid from usage data. ([launch post](https://aws.amazon.com/about-aws/whats-new/2026/11/map-integration-with-aws-transform/))
+- **AWS Marketplace agent mode.** Day 3 Partner, available since November 19. Customers and their agents search by use case, check vendor compliance with Drata and Vanta evidence and buy with a person confirming, including through MCP. ([launch post](https://aws.amazon.com/about-aws/whats-new/2026/11/aws-marketplace/aws-marketplace-agent-mode-expansion/))
+- **Partner Central seller tools in Quick.** Day 3 Partner, available since November 20. AI-assisted Marketplace listings, agentic co-sell and funding eligibility through Quick and a Partner Central MCP server. ([APN post](https://aws.amazon.com/blogs/apn/new-ai-powered-capabilities-in-aws-partner-central/))
 - **AWS Ops Agent.** Day 3. The successor to AWS DevOps Agent. Code change risk analysis is generally available and free until February 2, 2027, and the networking and FinOps specialists are in preview. ([Ops Agent blog](https://aws.amazon.com/blogs/mt/aws-ops-agent-evolution-of-aws-devops-agent/), [code change post](https://aws.amazon.com/about-aws/whats-new/2026/12/ops-agent-code-change-analysis/))
 
 ## 04 Agent platform
@@ -68,6 +71,16 @@ Status is from the linked launch posts, checked December 2. Items are placed whe
 - **P7-VeraRubin UltraServers and P7-Rubin instances.** Day 2, generally available through EC2 Capacity Blocks. ([launch post](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-p7-verarubin-rubin-available/))
 - **Trainium3SR.** Day 2, limited preview. An SRAM-based chip that works with Trainium3 to speed up response generation. ([Amazon post](https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip))
 - **Trainium4 UltraServers.** Announced in 2025, with an update on Day 2: on track for 10 times Trainium3's compute, expected in production in the second half of 2027. ([replay, 60:43](https://youtu.be/QIuhcK_r9MQ?t=3643))
+
+## Partner programs
+
+These were announced or presented at the Partner Keynote. They are programs rather than products in the stack, so they are not on the slide.
+
+- **Forward Deployed Engineering competency.** Day 3 Partner, launched November 29 with 22 services partners that take agentic AI from pilot to production. Free Skill Builder pathways lead to FDE Validated and FDE Advanced credentials. ([launch post](https://aws.amazon.com/about-aws/whats-new/2026/11/fde-competency-services-partners/), [pathways](https://aws.amazon.com/blogs/apn/new-fde-pathways-for-aws-partners-get-ready-for-production-agentic-ai-delivery/))
+- **Open Data and Interoperability category.** Day 3 Partner, posted November 19. A new AWS Data Competency category for software partners that keep customer data open to any engine or agent. ([APN post](https://aws.amazon.com/blogs/apn/new-categories-and-benefits-for-aws-data-competency-partners/))
+- **Salesforce plugin for AWS Quick.** Day 3 Partner, beta. Quick agents work in Salesforce within existing permissions. ([Salesforce post](https://www.salesforce.com/news/stories/salesforce-aws-trusted-business-context-for-ai/))
+- **Mission 44.** Day 3 Partner, announced December 2. AWS is principal partner of Lewis Hamilton's foundation, aiming to reach 50,000 young people with training and job placements. ([press release](https://press.aboutamazon.com/aws/2026/12/mission-44-and-aws-opening-pathways-into-the-careers-of-the-future))
+- **Partnerships for Good.** Day 3 Partner. Matches partners with social enterprises in education, health and climate, with AWS funding part of the work. ([program page](https://aws.amazon.com/partners/programs/community-impact/))
 
 ## Shown but not new
 
