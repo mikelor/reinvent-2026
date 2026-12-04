@@ -27,6 +27,17 @@ Baseline as of November 24, 2026. For each change, the aim is to record release 
 
 **Dec 3, Technical Innovations Keynote.** Quick was not mentioned. [Recap]({{ '/recaps/2026-12-03-technical-innovations/' | relative_url }})
 
+**Expo floor, Dec 3.** Conversations at the AWS Quick booths, as told by booth staff and not yet checked against documentation:
+
+- **Pricing.** Individual and Enterprise tiers. Enterprise is priced per user per month plus an infrastructure fee of about $250 a month per account, with no annual commitment. The fee is not confirmed on the pricing page.
+- **Trial.** Staff believed the six-month attendee trial is the middle tier, with agents, chats and flows. Sharing works only with people who also have a subscription.
+- **Identity and connectors.** Quick can use Microsoft Entra ID for sign-in, which staff said many customers do. More than 100 native connectors, with custom API or MCP connectors for anything else.
+- **Admin.** Built-in user and usage analytics, CloudTrail and CloudWatch for fuller observability, admin rules to turn features on and off, and a run view with step-level detail. Runs are billed by run time.
+- **Building.** Agents, flows, skills and apps are built through chat, with voice input, and existing skills, for example from Claude Code, can be imported. A drag-and-drop flow builder is "coming very soon."
+- **Industry bundles.** Found under Customize in the trial. No travel or hospitality bundle, which matches the seven industries in the launch post.
+
+**Next test.** In the trial, set up Entra ID sign-in, turn on CloudTrail, and confirm Enterprise pricing and the infrastructure fee before budgeting.
+
 ## Amazon Bedrock AgentCore
 
 **Baseline.** AgentCore supports deployment and operation of custom agents. AWS published a C# hosting path with `AWS.AgentCore.Hosting` in August. Runtime V2 became the default for new runtimes where supported in November, and the managed harness added Strands defaults and lifecycle hooks. OpenAI-powered Bedrock Managed Agents is a distinct preview path as of this baseline. [C# deployment](https://aws.amazon.com/blogs/developer/building-and-deploying-net-ai-agents-with-amazon-bedrock-agentcore/), [Runtime V2](https://aws.amazon.com/about-aws/whats-new/2026/11/new-agentcore-runtime-default/), [harness update](https://aws.amazon.com/blogs/machine-learning/amazon-bedrock-agentcore-harness-adds-strands-harness-defaults-built-in-tools-and-lifecycle-hooks/), [Managed Agents preview](https://aws.amazon.com/about-aws/whats-new/2026/09/bedrock-managed-agents-preview/)
@@ -132,6 +143,8 @@ Using the same synthetic order for both:
 **Dec 1, CEO Keynote.** Outcome 2 is the kind of rule AWS Greenlight is built to enforce: its launch post uses a refund that must pass required checks first as the example, enforced outside the agent. Greenlight could be tested here through AgentCore Gateway, though no Connect integration was announced. Delta's flight rebooking pilot was the keynote example. [Recap]({{ '/recaps/2026-12-01-ceo/' | relative_url }}), [Greenlight](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-greenlight-preview)
 
 **Other keynotes, Nov 30 to Dec 3.** Amazon Connect, Amazon Lex and contact centers were not mentioned in the Developer, Data and AI, Partner or Technical Innovations keynotes, so the two-outcome test stands as written. Two items from them apply to it. Delta's on-behalf-of token exchange, from the Data and AI Keynote, is a pattern for the open question of which identity writes the case. Security Threat Check, from Day 4, is a candidate check on the refund action in outcome 2 once it has a release status. [Data and AI recap]({{ '/recaps/2026-12-02-data-ai/' | relative_url }}), [Day 4 recap]({{ '/recaps/2026-12-03-technical-innovations/' | relative_url }})
+
+**Expo floor, Dec 3.** At the Communication Developer Services booth, staff described it as the messaging layer partners build on, covering RCS, email, one-time passwords, push notifications and app-to-app messaging. Their example was Alexa for Shopping, where a customer sent a photo of a refrigerator, got a carousel of grocery items and checked out inside the text thread. Staff positioned it as a lighter-weight way to reach customers than Amazon Connect, with Connect still the choice when voice is needed. Not yet checked against documentation.
 
 ## Microsoft 365 Copilot, Copilot Studio and Foundry
 
