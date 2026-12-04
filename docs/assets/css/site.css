@@ -85,6 +85,10 @@ h4 { font-size: 1.05rem; font-weight: 700; margin: 1.5rem 0 0.4rem; }
 .listen-card img, .listen-card svg { display: block; flex: none; }
 .listen-card img { border-radius: 50%; }
 .listen-card .doc-icon { color: var(--teal); }
+.download { display: flex; align-items: flex-start; gap: 0.6rem; margin: 1rem 0 0; line-height: 1.45; }
+.download svg { flex: none; color: var(--teal); margin-top: 0.05rem; }
+.download a { font-weight: 600; }
+.download-note { color: var(--muted); }
 @media (max-width: 40rem) { .listen { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (prefers-reduced-motion: reduce) { .listen-card { transition: none; } .listen-card:hover { transform: none; } }
 .status-note { margin: 1.5rem 0 0; padding: 0.9rem 1.1rem; max-width: var(--measure); background: var(--surface); border-left: 4px solid var(--rose); font-size: 0.975rem; }

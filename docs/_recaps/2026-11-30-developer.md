@@ -8,6 +8,8 @@ venue: "The Venetian, Las Vegas"
 speakers: "Marc Brooker, Eric Johnson, Martin Beeby, Neha Rungta, with Werner Vogels presenting the Now Go Build Award"
 replay: "https://youtu.be/4AiKCcx825g"
 slackcast: "https://podslacker.com/slackcasts/AWS%20reInvent%202026/aws_reinvent_2026_developer_keynote_4AiKCcx825g_page.html"
+docx: "/assets/files/reinvent-2026-day-1-developer-keynote-recap.docx"
+docx_size: "42 KB"
 summary: "AWS spent the night on how developers hand more work to agents without losing control of quality: a rebuilt Amplify for getting agent-written apps live, shared Kiro crews for teams, a default agent harness from Strands, and a gated preview that pairs models with automated reasoning to find concurrency bugs."
 headlines:
   - "A new AWS Amplify takes an app from local development to canary deployments, with a skill that coding agents use to wire up the database and sign-in."

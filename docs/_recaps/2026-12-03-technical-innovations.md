@@ -8,6 +8,8 @@ venue: "The Venetian, Las Vegas"
 speakers: "Matt Wood, with Ron (Trainium team), Oliver Cameron (Odyssey), Colm MacCárthaigh and Amy Herzog"
 replay: "https://youtu.be/0wajYQ2eZGA"
 slackcast: "https://podslacker.com/slackcasts/AWS%20reInvent%202026/aws_reinvent_2026_technical_innovations_keynote_0wajYQ2eZGA_page.html"
+docx: "/assets/files/reinvent-2026-day-4-technical-innovations-keynote-recap.docx"
+docx_size: "32 KB"
 summary: "Matt Wood argued that where you build shapes what you build, and showed the engineering under AWS that lowers those constraints: data centers delivered room by room, a Trainium4 update, a randomized data center network, EBS volumes billed for the blocks you use, and new defenses for agents. He closed by asking teams to judge models by the cost and time of a completed task, not by tokens."
 headlines:
   - "EBS adaptive volumes, in general purpose and I/O optimized types, bill for the blocks in use rather than the size provisioned, using TRIM from the guest operating system."
