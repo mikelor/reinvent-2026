@@ -7,9 +7,10 @@ when: "Wednesday, December 2, 8:30 a.m. PT"
 venue: "The Venetian, Las Vegas"
 speakers: "Swami Sivasubramanian, with Andy Warfield, Hannes Mühleisen (DuckDB Labs), Britney Doncaster (Delta), Francessca Vasquez and Marianne Johnson (Cox Automotive)"
 replay: "https://youtu.be/ELLEbQ2o83M"
+slackcast: "https://podslacker.com/slackcasts/AWS%20reInvent%202026/data_ai_keynote_aws_reinvent_2026_ELLEbQ2o83M_page.html"
 summary: "Agents are built on data, and the data infrastructure has to change for them: Aurora previews for agent-driven development, a catalog and DuckDB for analytics, data grants in development, AWS Context as a building block, and AWS Ops Agent."
 alt_url: /recaps/2026-12-02-data-ai/
-alt_label: "Read the full recap"
+alt_label: "Read the recap"
 ---
 
 ## Keynote highlights

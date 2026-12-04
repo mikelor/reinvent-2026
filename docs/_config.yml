@@ -3,6 +3,7 @@ description: "Daily keynote recaps, session notes and an AWS and Microsoft agent
 url: "https://mikelor.github.io"
 baseurl: "/reinvent-2026"
 replay_channel: "https://www.youtube.com/@AWSEventsChannel"
+spotify_show: "https://open.spotify.com/show/033n6Kg6R1cGNGXVdMGRDz"
 
 markdown: kramdown
 kramdown:

@@ -7,6 +7,7 @@ when: "Monday, November 30, 7:30 p.m. PT"
 venue: "The Venetian, Las Vegas"
 speakers: "Marc Brooker, Eric Johnson, Martin Beeby, Neha Rungta, with Werner Vogels presenting the Now Go Build Award"
 replay: "https://youtu.be/4AiKCcx825g"
+slackcast: "https://podslacker.com/slackcasts/AWS%20reInvent%202026/aws_reinvent_2026_developer_keynote_4AiKCcx825g_page.html"
 summary: "AWS spent the night on how developers hand more work to agents without losing control of quality: a rebuilt Amplify for getting agent-written apps live, shared Kiro crews for teams, a default agent harness from Strands, and a gated preview that pairs models with automated reasoning to find concurrency bugs."
 headlines:
   - "A new AWS Amplify takes an app from local development to canary deployments, with a skill that coding agents use to wire up the database and sign-in."
@@ -14,7 +15,7 @@ headlines:
   - "Project C2, a neurosymbolic bug finder, entered gated preview. AWS says it found about 800 reproducible bugs in 22 open source databases and storage systems."
   - "No one on stage mentioned C#, .NET or Visual Studio."
 alt_url: /recaps/2026-11-30-developer-summary/
-alt_label: "Read the short summary"
+alt_label: "Read the brief"
 status: "Checked December 1"
 status_note: "Names, dates, Regions and release status were checked against AWS, Kiro and Strands launch posts on December 1. Where a launch post does not confirm something shown on stage, the text says so. Comparisons with Microsoft and GitHub products are the author's reading, not vendor claims."
 ---

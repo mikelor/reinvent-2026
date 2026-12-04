@@ -7,9 +7,10 @@ when: "Tuesday, December 1, 8:30 a.m. PT"
 venue: "The Venetian, Las Vegas"
 speakers: "Matt Garman, with Tony Xu (DoorDash), Hannes Mühleisen (DuckDB), Peter DeSantis, Barbara Karuth-Zelle (Allianz) and Sam Altman (OpenAI)"
 replay: "https://youtu.be/QIuhcK_r9MQ"
+slackcast: "https://podslacker.com/slackcasts/AWS%20reInvent%202026/aws_reinvent_2026_ceo_keynote_with_matt_garman_Q4zmoZfJdEs_page.html"
 summary: "What stops agents reaching production, and AWS's answers: Amazon Ergo, DuckDB across AWS analytics, AWS Context, Bedrock Gateway, AWS Greenlight with IAM for agents, and an expanded AWS Continuum."
 alt_url: /recaps/2026-12-01-ceo/
-alt_label: "Read the full recap"
+alt_label: "Read the recap"
 ---
 
 ## Keynote highlights

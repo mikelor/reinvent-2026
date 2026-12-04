@@ -7,6 +7,7 @@ when: "Thursday, December 3, 8:30 a.m. PT"
 venue: "The Venetian, Las Vegas"
 speakers: "Matt Wood, with Ron (Trainium team), Oliver Cameron (Odyssey), Colm MacCárthaigh and Amy Herzog"
 replay: "https://youtu.be/0wajYQ2eZGA"
+slackcast: "https://podslacker.com/slackcasts/AWS%20reInvent%202026/aws_reinvent_2026_technical_innovations_keynote_0wajYQ2eZGA_page.html"
 summary: "Matt Wood argued that where you build shapes what you build, and showed the engineering under AWS that lowers those constraints: data centers delivered room by room, a Trainium4 update, a randomized data center network, EBS volumes billed for the blocks you use, and new defenses for agents. He closed by asking teams to judge models by the cost and time of a completed task, not by tokens."
 headlines:
   - "EBS adaptive volumes, in general purpose and I/O optimized types, bill for the blocks in use rather than the size provisioned, using TRIM from the guest operating system."
@@ -14,7 +15,7 @@ headlines:
   - "Trainium4 got more detail: 10 times Trainium3's compute, five times the memory bandwidth and hardware quantization that AWS says keeps 98 percent of precision at four bits. Still expected in the second half of 2027."
   - "Wood's ask: measure agents by time and cost per completed task. He used Amazon Ergo, launched on Day 2, as the example."
 alt_url: /recaps/2026-12-03-technical-innovations-summary/
-alt_label: "Read the short summary"
+alt_label: "Read the brief"
 status: "Checked December 3"
 status_note: "Names, dates and release status were checked on December 3 against the AWS What's New feed, Amazon's re:Invent news page, the Bedrock model card for Ergo and Odyssey's announcement. Most items shown were announced earlier: the network design in May, Built Together on October 2, the carbon goal on November 17, EBS adaptive volumes on November 30, and Ergo, Trainium3SR and the Trainium4 figures on December 1. No launch post was found for Security Threat Check, Project Package Hound or Neuron Explorer. The text says where a figure was said on stage only. Comparisons with Microsoft products are the author's reading, not vendor claims."
 ---

@@ -7,9 +7,10 @@ when: "Thursday, December 3, 8:30 a.m. PT"
 venue: "The Venetian, Las Vegas"
 speakers: "Matt Wood, with Ron (Trainium team), Oliver Cameron (Odyssey), Colm MacCárthaigh and Amy Herzog"
 replay: "https://youtu.be/0wajYQ2eZGA"
+slackcast: "https://podslacker.com/slackcasts/AWS%20reInvent%202026/aws_reinvent_2026_technical_innovations_keynote_0wajYQ2eZGA_page.html"
 summary: "The engineering under AWS: data centers delivered room by room, Trainium4 details, a randomized data center network, EBS adaptive volumes, Security Threat Check for agents, and Matt Wood's case for judging models by completed tasks, not tokens."
 alt_url: /recaps/2026-12-03-technical-innovations/
-alt_label: "Read the full recap"
+alt_label: "Read the recap"
 ---
 
 ## Keynote highlights

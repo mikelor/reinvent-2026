@@ -7,9 +7,10 @@ when: "Monday, November 30, 7:30 p.m. PT"
 venue: "The Venetian, Las Vegas"
 speakers: "Marc Brooker, Eric Johnson, Martin Beeby, Neha Rungta, with Werner Vogels presenting the Now Go Build Award"
 replay: "https://youtu.be/4AiKCcx825g"
+slackcast: "https://podslacker.com/slackcasts/AWS%20reInvent%202026/aws_reinvent_2026_developer_keynote_4AiKCcx825g_page.html"
 summary: "How developers hand more work to agents without losing control of quality: a rebuilt Amplify, shared Kiro crews, a Strands harness for Rust, and Project C2 for finding concurrency bugs."
 alt_url: /recaps/2026-11-30-developer/
-alt_label: "Read the full recap"
+alt_label: "Read the recap"
 ---
 
 ## Keynote highlights

@@ -78,6 +78,15 @@ h4 { font-size: 1.05rem; font-weight: 700; margin: 1.5rem 0 0.4rem; }
 .facts dt { font-size: 0.875rem; color: var(--muted); }
 .facts dd { margin: 0; font-weight: 600; }
 .alt-link { margin: 1.25rem 0 0; font-weight: 600; }
+.listen { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0.75rem; margin: 1.5rem 0 0; }
+.listen-card { display: flex; flex-direction: column; align-items: center; justify-content: space-between; gap: 0.75rem; padding: 1rem 0.75rem; border: 1px solid var(--rule); border-radius: 10px; background: var(--surface); color: var(--ink); text-align: center; font-weight: 600; line-height: 1.3; text-decoration: none; transition: border-color 0.15s, transform 0.15s; }
+.listen-card:hover { border-color: var(--rose); transform: translateY(-1px); }
+.listen-card:focus-visible { outline: 3px solid var(--rose); outline-offset: 2px; }
+.listen-card img, .listen-card svg { display: block; flex: none; }
+.listen-card img { border-radius: 50%; }
+.listen-card .doc-icon { color: var(--teal); }
+@media (max-width: 40rem) { .listen { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (prefers-reduced-motion: reduce) { .listen-card { transition: none; } .listen-card:hover { transform: none; } }
 .status-note { margin: 1.5rem 0 0; padding: 0.9rem 1.1rem; max-width: var(--measure); background: var(--surface); border-left: 4px solid var(--rose); font-size: 0.975rem; }
 
 /* Announcements by layer: product names stand out from the description */

@@ -7,9 +7,10 @@ when: "Wednesday, December 2, 3:00 p.m. PT"
 venue: "The Venetian, Las Vegas"
 speakers: "Ruba Borno, with Drew Pinto (Marriott), Bob Cagnazzi (Presidio), Lewis Hamilton (Mission 44, on video), Matt Garman and Matt Yanchyshyn"
 replay: "https://youtu.be/lphJhplchWQ"
+slackcast: "https://podslacker.com/slackcasts/AWS%20reInvent%202026/aws_reinvent_2026_aws_partner_keynote_lphJhplchWQ_page.html"
 summary: "Partner launches for the agentic era: MAP funding inside AWS Transform, a Forward Deployed Engineering competency, AWS Marketplace agent mode and AI seller tools, with customer stories from Marriott, AbbVie and Presidio."
 alt_url: /recaps/2026-12-02-partner/
-alt_label: "Read the full recap"
+alt_label: "Read the recap"
 ---
 
 ## Keynote highlights
